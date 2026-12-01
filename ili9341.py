@@ -102,7 +102,7 @@ class Display(object):
             spi: SPI interface.
             cs: Chip select pin.
             dc: Data/command pin.
-            rst: Reset pin, or None when reset is hardwired.
+            rst: Reset pin, or None when reset is hardwired to 3V3.
             width: Screen width.
             height: Screen height.
             rotation: 0, 90, 180 or 270.

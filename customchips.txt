@@ -1,0 +1,100 @@
+max30102.chip.c:
+  
+#include "wokwi-api.h"
+#include <math.h>
+#include <stdlib.h>
+
+typedef struct {
+  uint8_t reg_addr;
+  uint8_t byte_idx;
+  uint32_t current_ir;
+  uint32_t bpm_attr;
+  float phase;
+} chip_state_t;
+
+static void update_ir_sample(chip_state_t *chip) {
+  float bpm = attr_read_float(chip->bpm_attr);
+  if (bpm < 40.0f) bpm = 72.0f;
+
+  // Advance heartbeat phase (~40 Hz loop rate)
+  chip->phase += (bpm / 60.0f) * 0.025f;
+  if (chip->phase >= 1.0f) chip->phase -= 1.0f;
+
+  // Realistic PPG pulse waveform (sharp systolic peak + dicrotic notch)
+  float p = chip->phase;
+  float wave = expf(-powf((p - 0.15f) / 0.06f, 2.0f)) * 4500.0f
+             + expf(-powf((p - 0.32f) / 0.09f, 2.0f)) * 1600.0f;
+
+  chip->current_ir = 50000 + (uint32_t)wave;
+}
+
+static bool on_i2c_connect(void *user_data, uint32_t address, bool read) {
+  chip_state_t *chip = (chip_state_t *)user_data;
+  if (read) {
+    chip->byte_idx = 0;
+    if (chip->reg_addr == 0x07) {
+      update_ir_sample(chip);
+    }
+  }
+  return true;
+}
+
+static uint8_t on_i2c_read(void *user_data) {
+  chip_state_t *chip = (chip_state_t *)user_data;
+  if (chip->reg_addr == 0xFF) return 0x15; // Official MAX30102 Part ID
+  if (chip->reg_addr == 0x04) return 0x01; // FIFO write pointer
+  if (chip->reg_addr == 0x06) return 0x00; // FIFO read pointer (1 sample ready)
+
+  if (chip->reg_addr == 0x07) {
+    // 18-bit IR sample packed MSB-first into 3 bytes
+    uint32_t v = chip->current_ir & 0x3FFFF;
+    uint8_t out = 0;
+    if (chip->byte_idx == 0) out = (v >> 16) & 0x03;
+    else if (chip->byte_idx == 1) out = (v >> 8) & 0xFF;
+    else out = v & 0xFF;
+    chip->byte_idx = (chip->byte_idx + 1) % 3;
+    return out;
+  }
+  return 0;
+}
+
+static bool on_i2c_write(void *user_data, uint8_t data) {
+  chip_state_t *chip = (chip_state_t *)user_data;
+  chip->reg_addr = data;
+  chip->byte_idx = 0;
+  return true;
+}
+
+void chip_init(void) {
+  chip_state_t *chip = calloc(1, sizeof(chip_state_t));
+  chip->bpm_attr = attr_init_float("bpm", 75.0f);
+
+  const i2c_config_t i2c = {
+    .address = 0x57,
+    .scl = pin_init("SCL", INPUT),
+    .sda = pin_init("SDA", INPUT),
+    .connect = on_i2c_connect,
+    .read = on_i2c_read,
+    .write = on_i2c_write,
+    .user_data = chip,
+  };
+  i2c_init(&i2c);
+}
+
+
+max30102.chip.json:
+{
+  "name": "MAX30102",
+  "author": "DIY Polygraph",
+  "pins": ["VCC", "GND", "SDA", "SCL"],
+  "controls": [
+    {
+      "id": "bpm",
+      "label": "Heart Rate (BPM)",
+      "type": "range",
+      "min": 45,
+      "max": 180,
+      "step": 1
+    }
+  ]
+}

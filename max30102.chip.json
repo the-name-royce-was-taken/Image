@@ -1,0 +1,15 @@
+{
+  "name": "MAX30102",
+  "author": "DIY Polygraph",
+  "pins": ["VCC", "GND", "SDA", "SCL"],
+  "controls": [
+    {
+      "id": "bpm",
+      "label": "Heart Rate (BPM)",
+      "type": "range",
+      "min": 45,
+      "max": 190,
+      "step": 1
+    }
+  ]
+}

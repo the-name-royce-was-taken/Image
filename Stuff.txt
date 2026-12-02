@@ -76,6 +76,7 @@ typedef struct {
     uint8_t overflow_counter;
 
     uint32_t bpm_attr;
+    uint32_t log_counter;
 
     timer_t timer;
 
@@ -406,6 +407,21 @@ static void generate_sample(chip_state_t *chip) {
         wave,
         ir_current
     );
+
+    /* log every 100 generated samples to the Wokwi Chips Console */
+    chip->log_counter++;
+    if (chip->log_counter >= 100) {
+        chip->log_counter = 0;
+        printf(
+            "MAX30102 | BPM: %.1f | phase: %.4f | wave: %.1f | RED: %lu | IR: %lu | FIFO: %u\n",
+            bpm,
+            chip->heartbeat_phase,
+            wave,
+            (unsigned long)red,
+            (unsigned long)ir,
+            chip->fifo_count
+        );
+    }
 
     fifo_push(chip, red, ir);
 }

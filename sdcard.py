@@ -62,20 +62,34 @@ class SDCard:
 
         self.init_spi(100000)
 
+        # allow the card time to power up before sending commands
+
+        time.sleep_ms(100)
+
         # clock card at least 100 cycles with cs high
 
-        for i in range(16):
-            self.spi.write(b"\xff")
+        for i in range(20):
+            self.spi.write(b"\\xff")
 
         print("sd: sending cmd0")
 
-        # CMD0: initialize card
+        # CMD0: initialize card; retry while the card enters SPI mode
 
-        for _ in range(5):
-            if self.cmd(0, 0) == _R1_IDLE_STATE:
+        cmd0_response = -1
+
+        for attempt in range(10):
+            cmd0_response = self.cmd(0, 0)
+
+            if cmd0_response == _R1_IDLE_STATE:
                 break
+
+            time.sleep_ms(10)
+
         else:
-            raise OSError("no SD card")
+            raise OSError(
+                "no SD card (CMD0 response: " +
+                str(cmd0_response) + ")"
+            )
 
         print("sd: card entered idle state")
 
@@ -240,7 +254,7 @@ class SDCard:
 
     def cmd(self, cmd, arg, final=0, release=True, skip1=False):
 
-        self.cs(0)
+        self.cs.value(0)
 
         # create and send command
 
@@ -283,21 +297,21 @@ class SDCard:
 
                 if release:
 
-                    self.cs(1)
+                    self.cs.value(1)
                     self.spi.write(b"\xff")
 
                 return response
 
         # timeout
 
-        self.cs(1)
+        self.cs.value(1)
         self.spi.write(b"\xff")
 
         return -1
 
     def readinto(self, buf, release):
 
-        self.cs(0)
+        self.cs.value(0)
 
         # wait for data token
 
@@ -315,7 +329,7 @@ class SDCard:
 
         else:
 
-            self.cs(1)
+            self.cs.value(1)
 
             raise OSError("timeout waiting for response")
 
@@ -335,12 +349,12 @@ class SDCard:
 
         if release:
 
-            self.cs(1)
+            self.cs.value(1)
             self.spi.write(b"\xff")
 
     def write(self, token, buf, release):
 
-        self.cs(0)
+        self.cs.value(0)
 
         # send start token, data and checksum
 
@@ -354,7 +368,7 @@ class SDCard:
 
         if (self.spi.read(1, 0xFF)[0] & 0x1F) != 0x05:
 
-            self.cs(1)
+            self.cs.value(1)
             self.spi.write(b"\xff")
 
             return
@@ -366,12 +380,12 @@ class SDCard:
 
         if release:
 
-            self.cs(1)
+            self.cs.value(1)
             self.spi.write(b"\xff")
 
     def write_token(self, token):
 
-        self.cs(0)
+        self.cs.value(0)
 
         self.spi.read(1, token)
         self.spi.write(b"\xff")
@@ -379,7 +393,7 @@ class SDCard:
         while self.spi.read(1, 0xFF)[0] == 0x00:
             pass
 
-        self.cs(1)
+        self.cs.value(1)
         self.spi.write(b"\xff")
 
     def readblocks(self, block_num, buf):
@@ -402,7 +416,7 @@ class SDCard:
                 release=False
             ) != 0:
 
-                self.cs(1)
+                self.cs.value(1)
 
                 raise OSError(5)
 
@@ -418,7 +432,7 @@ class SDCard:
                 release=False
             ) != 0:
 
-                self.cs(1)
+                self.cs.value(1)
 
                 raise OSError(5)
 
@@ -475,7 +489,7 @@ class SDCard:
                 release=False
             ) != 0:
 
-                self.cs(1)
+                self.cs.value(1)
 
                 raise OSError(5)
 

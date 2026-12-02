@@ -1,7 +1,12 @@
 {
   "name": "MAX30102",
   "author": "DIY Polygraph",
-  "pins": ["VCC", "GND", "SDA", "SCL"],
+  "pins": [
+    "VCC",
+    "GND",
+    "SDA",
+    "SCL"
+  ],
   "controls": [
     {
       "id": "bpm",

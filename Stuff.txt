@@ -304,61 +304,35 @@ static double smoothstep(double x) {
 
 static double ppg_waveform(double phase) {
     /*
-       simulated pulse:
-       - smooth systolic rise
-       - rounded systolic peak
-       - gradual falling edge
-       - small dicrotic notch
-       - low signal between pulses
+       deterministic simulated PPG pulse:
+       - one large systolic peak
+       - a smaller secondary diastolic peak
+       - a visible trough between the two peaks
+       - fixed amplitude on every heartbeat
+
+       this is a display/test waveform, not a model of
+       an individual person's changing blood-flow signal
     */
 
-    double wave = 0.0;
+    const double systolic_amplitude = 6500.0;
+    const double secondary_amplitude = 1850.0;
 
-    const double rise_start = 0.08;
-    const double peak_time = 0.17;
-    const double decay_end = 0.78;
+    const double systolic_peak =
+        gaussian(phase, 0.18, 0.045);
 
-    if (phase >= rise_start && phase < peak_time) {
-        double x =
-            (phase - rise_start) /
-            (peak_time - rise_start);
+    const double secondary_peak =
+        gaussian(phase, 0.42, 0.060);
 
-        double rise = smoothstep(x);
-
-        wave = 6500.0 * rise;
-    }
-
-    else if (phase >= peak_time && phase < decay_end) {
-        double x =
-            (phase - peak_time) /
-            (decay_end - peak_time);
-
-        double decay =
-            exp(-4.0 * x);
-
-        wave = 6500.0 * decay;
-    }
-
-    /*
-       small notch on the falling edge
-    */
-
-    wave -= 420.0 *
-        gaussian(phase, 0.37, 0.025);
-
-    /*
-       small secondary wave after the notch
-    */
-
-    wave += 350.0 *
-        gaussian(phase, 0.43, 0.035);
+    double wave =
+        (systolic_amplitude * systolic_peak) +
+        (secondary_amplitude * secondary_peak);
 
     if (wave < 0.0) {
         wave = 0.0;
     }
 
     return wave;
-}
+}}
 
 
 /* ---------------------------------------------------------

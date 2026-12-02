@@ -69,7 +69,7 @@ class SDCard:
         # clock card at least 100 cycles with cs high
 
         for i in range(20):
-            self.spi.write(b"\\xff")
+            self.spi.write(b"\xff")
 
         print("sd: sending cmd0")
 

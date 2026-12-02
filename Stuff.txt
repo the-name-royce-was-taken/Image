@@ -1,500 +1,916 @@
-[1:33:06 PM] [LOG] [VERA][multiplayer] host-remote-state-relay-sent {"role":"host","bytes":52}
-[1:33:06 PM] [LOG] [VERA][multiplayer] host-relayed-remote-states {"count":1,"remoteSlots":[2]}
-[1:33:06 PM] [LOG] [VERA][multiplayer] fire-dispatched {"senderSlot":2,"payloadSlot":2,"routedSlot":2,"eventId":"2:58","weapon":"ak47"}
-[1:33:06 PM] [LOG] [VERA][adapter] shot-simulate {"remoteSlot":2,"weapon":"ak47","shooterPosition":[-55.82581924636339,-6.155087423946679,-36.85990041949707],"localPlayerPosition":[-47.82,-7.336171413262008,-50.32],"localHealth":100}
-[1:33:06 PM] [LOG] [VERA][adapter] shot-firebullet-returned {"remoteSlot":2,"localHealthAfter":100}
-[1:33:07 PM] [LOG] [VERA][signaling] websocket-received {"type":"state","bytes":107,"slot":0}
-[1:33:07 PM] [LOG] [VERA][signaling] message-processing {"type":"state","slot":0}
-[1:33:07 PM] [LOG] [VERA][signaling] state-packet-decoded {"fromSlot":2,"bytes":52,"encodedBytes":72}
-[1:33:07 PM] [LOG] [VERA][multiplayer] transport-state-received {"role":"host","localSlot":0,"fromSlot":2,"bytes":52}
-[1:33:07 PM] [LOG] [VERA][adapter] packet-processing-decoded {"active":true,"role":"host","localSlot":0,"packetBytes":52,"decodedSlot":2,"sequence":1870}
-[1:33:08 PM] [LOG] [VERA][adapter] player-to-bot-position-applied {"slot":2,"botName":"Player","position":[-55.75985336303711,-6.219712257385254,-37.46128845214844],"previous":{"x":-55.75985336303711,"y":-6.219712257385254,"z":-37.46128845214844},"distance":0,"weapon":"ak47","incomingAlive":true,"incomingHealth":100,"aliveBefore":true,"deathAnimT":0,"rootVisible":true}
-[1:33:08 PM] [LOG] [VERA][adapter] roster {"role":"host","localSlot":0,"slots":[2,1],"teams":[[2,"T"],[1,""]]}
-[1:33:08 PM] [LOG] [VERA][adapter] remote-bot-created {"remoteSlot":1,"team":"T","botCount":2}
-[1:33:08 PM] [LOG] [VERA][adapter] player-to-bot-mapped {"remoteSlot":1,"botName":"Player 1","botAlive":false,"botCount":2,"created":true}
-[1:33:08 PM] [LOG] [VERA][adapter] remote-spawn-awaiting-state {"slot":1,"position":[0.018079116562834667,-4.0367641952354845,27.529312871227376]}
-[1:33:08 PM] [LOG] [VERA][multiplayer] multiplayer-roster-updated {"role":"host","localSlot":0,"players":[{"slot":0,"role":"host","name":"Player"},{"slot":2,"role":"guest","name":"Player"},{"slot":1,"role":"guest","name":""}],"teams":[[0,"CT"],[2,"T"]]}
-[1:33:08 PM] [LOG] [VERA][multiplayer] player-name-sent {"slot":0,"name":"Player"}
-[1:33:08 PM] [WARN] THREE.WebGLRenderer: KHR_parallel_shader_compile extension not supported.
-[1:33:08 PM] [LOG] [VERA][multiplayer] player-name-received {"slot":1,"name":"Player"}
-[1:33:08 PM] [LOG] [VERA][multiplayer] local-state-packet-sent {"role":"host","slot":0,"tick":2110,"sequence":2110,"bytes":52,"position":[-46.22690955147751,-7.620574182386514,-51.57293933404831],"alive":true,"health":73}
-[1:33:08 PM] [LOG] [VERA][adapter] state-self-echo {"senderSlot":0,"localSlot":0}
-[1:33:09 PM] [LOG] [VERA][multiplayer] fire-control-sent {"role":"host","slot":0,"eventId":"0:80","weapon":"p90"}
-[1:33:09 PM] [LOG] [VERA][multiplayer] match-update-sent {"role":"host","phase":"playing","roundActive":true}
-[1:33:09 PM] [LOG] [VERA][multiplayer] fire-duplicate {"senderSlot":0,"eventId":"0:80"}
-[1:33:09 PM] [LOG] [VERA][signaling] websocket-sent {"action":"state","bytes":100,"readyState":1}
-[1:33:09 PM] [LOG] [VERA][multiplayer] transport-control-received {"role":"host","localSlot":0,"fromSlot":0,"type":"fire","eventId":"0:82"}
-[1:33:09 PM] [LOG] [VERA][multiplayer] control-dispatched {"type":"fire","role":"host","localSlot":0,"fromSlot":0,"payloadSlot":0,"matchStarted":true}
-[1:33:09 PM] [LOG] [VERA][adapter] state-accepted {"role":"host","senderSlot":2,"payloadSlot":2,"mappedSlot":2,"sequence":1892,"position":[-55.00270080566406,-6.191957473754883,-36.98797607421875],"remoteExists":true,"rosterSlots":[2,1]}
-[1:33:09 PM] [LOG] [VERA][adapter] packet-buffered-for-remote {"slot":2,"sequence":1892,"buffered":12,"remoteMapped":true}
-[1:33:09 PM] [LOG] [VERA][multiplayer] host-remote-state-relay-sent {"role":"host","bytes":52}
-[1:33:09 PM] [LOG] [VERA][multiplayer] host-relayed-remote-states {"count":1,"remoteSlots":[2,1]}
-[1:33:09 PM] [LOG] [VERA][multiplayer] fire-dispatched {"senderSlot":2,"payloadSlot":2,"routedSlot":2,"eventId":"2:66","weapon":"ak47"}
-[1:33:09 PM] [LOG] [VERA][adapter] shot-simulate {"remoteSlot":2,"weapon":"ak47","shooterPosition":[-54.95539097411861,-6.190817342381381,-36.958173770143034],"localPlayerPosition":[-47.96455814268061,-6.822696665681602,-47.14864913730135],"localHealth":73}
-[1:33:09 PM] [LOG] [VERA][adapter] shot-firebullet-returned {"remoteSlot":2,"localHealthAfter":46}
-[1:33:10 PM] [LOG] [VERA][signaling] websocket-received {"type":"state","bytes":107,"slot":0}
-[1:33:10 PM] [LOG] [VERA][signaling] message-processing {"type":"state","slot":0}
-[1:33:10 PM] [LOG] [VERA][signaling] state-packet-decoded {"fromSlot":0,"bytes":52,"encodedBytes":72}
-[1:33:10 PM] [LOG] [VERA][multiplayer] transport-state-received {"role":"host","localSlot":0,"fromSlot":0,"bytes":52}
-[1:33:10 PM] [LOG] [VERA][adapter] packet-processing-decoded {"active":true,"role":"host","localSlot":0,"packetBytes":52,"decodedSlot":0,"sequence":2139}
-[1:33:11 PM] [LOG] [VERA][adapter] player-to-bot-position-applied {"slot":2,"botName":"Player","position":[-54.503268058258044,-6.117484599758188,-36.2018143600498],"previous":{"x":-54.47412116482886,"y":-6.128549305697597,"z":-36.2738419953401},"distance":0.07848534487157419,"weapon":"ak47","incomingAlive":true,"incomingHealth":34,"aliveBefore":true,"deathAnimT":0,"rootVisible":true}
-[1:33:11 PM] [WARN] THREE.WebGLRenderer: KHR_parallel_shader_compile extension not supported.
-[1:33:11 PM] [LOG] [VERA][multiplayer] local-state-packet-sent {"role":"host","slot":0,"tick":2153,"sequence":2153,"bytes":52,"position":[-49.89337868260485,-6.786746346821059,-41.33892380628376],"alive":false,"health":-8}
-[1:33:11 PM] [LOG] [VERA][adapter] state-self-echo {"senderSlot":0,"localSlot":0}
-[1:33:12 PM] [LOG] [VERA][signaling] websocket-sent {"action":"control","bytes":134,"readyState":1}
-[1:33:12 PM] [LOG] [VERA][multiplayer] match-update-sent {"role":"host","phase":"playing","roundActive":true}
-[1:33:12 PM] [LOG] [VERA][adapter] state-accepted {"role":"host","senderSlot":2,"payloadSlot":2,"mappedSlot":2,"sequence":1937,"position":[-55.09018325805664,-5.992400169372559,-35.73762512207031],"remoteExists":true,"rosterSlots":[2,1]}
-[1:33:12 PM] [LOG] [VERA][adapter] packet-buffered-for-remote {"slot":2,"sequence":1937,"buffered":12,"remoteMapped":true}
-[1:33:12 PM] [LOG] [VERA][multiplayer] host-remote-state-relay-sent {"role":"host","bytes":52}
-[1:33:12 PM] [LOG] [VERA][multiplayer] host-relayed-remote-states {"count":2,"remoteSlots":[2,1]}
-[1:33:12 PM] [LOG] [VERA][multiplayer] transport-control-received {"role":"host","localSlot":0,"fromSlot":0,"type":"match-state"}
-[1:33:12 PM] [LOG] [VERA][multiplayer] control-dispatched {"type":"match-state","role":"host","localSlot":0,"fromSlot":0,"matchStarted":true}
-[1:33:13 PM] [LOG] [VERA][signaling] websocket-received {"type":"state","bytes":107,"slot":0}
-[1:33:13 PM] [LOG] [VERA][signaling] message-processing {"type":"state","slot":0}
-[1:33:13 PM] [LOG] [VERA][multiplayer] fire-dispatched {"senderSlot":1,"payloadSlot":1,"routedSlot":1,"eventId":"1:174","weapon":"glock"}
-[1:33:13 PM] [LOG] [VERA][adapter] shot-simulate {"remoteSlot":1,"weapon":"glock","shooterPosition":[-5,-4.185825347900391,30],"localPlayerPosition":[-49.89337868260485,-6.786746346821059,-41.33892380628376],"localHealth":-8}
-[1:33:13 PM] [LOG] [VERA][adapter] shot-firebullet-returned {"remoteSlot":1,"localHealthAfter":-8}
-[1:33:13 PM] [LOG] [VERA][signaling] state-packet-decoded {"fromSlot":0,"bytes":52,"encodedBytes":72}
-[1:33:13 PM] [LOG] [VERA][multiplayer] transport-state-received {"role":"host","localSlot":0,"fromSlot":0,"bytes":52}
-[1:33:13 PM] [LOG] [VERA][adapter] packet-processing-decoded {"active":true,"role":"host","localSlot":0,"packetBytes":52,"decodedSlot":2,"sequence":2182}
-[1:33:14 PM] [LOG] [VERA][adapter] player-to-bot-position-applied {"slot":2,"botName":"Player","position":[-55.104754575649395,-5.992400169372559,-35.73708867468953],"previous":{"x":-55.209991869656434,"y":-5.992400169372559,"z":-35.73321433248461},"distance":0.10530858738699803,"weapon":"ak47","incomingAlive":true,"incomingHealth":34,"aliveBefore":true,"deathAnimT":0,"rootVisible":true}
-[1:33:14 PM] [LOG] [VERA][multiplayer] local-state-packet-sent {"role":"host","slot":0,"tick":2203,"sequence":2203,"bytes":52,"position":[-45.32,-7.336171413262008,-50.32],"alive":true,"health":100}
-[1:33:14 PM] [LOG] [VERA][adapter] state-self-echo {"senderSlot":0,"localSlot":0}
-[1:33:15 PM] [LOG] [VERA][signaling] websocket-sent {"action":"state","bytes":100,"readyState":1}
-[1:33:15 PM] [LOG] [VERA][multiplayer] match-update-sent {"role":"host","phase":"playing","roundActive":true}
-[1:33:15 PM] [LOG] [VERA][multiplayer] host-remote-state-relay-sent {"role":"host","bytes":52}
-[1:33:15 PM] [LOG] [VERA][multiplayer] host-relayed-remote-states {"count":2,"remoteSlots":[2,1]}
-[1:33:15 PM] [LOG] [VERA][adapter] state-accepted {"role":"host","senderSlot":1,"payloadSlot":1,"mappedSlot":1,"sequence":4717,"position":[-5,-4.185825347900391,30],"remoteExists":true,"rosterSlots":[2,1]}
-[1:33:15 PM] [LOG] [VERA][adapter] packet-buffered-for-remote {"slot":1,"sequence":4717,"buffered":12,"remoteMapped":true}
-[1:33:15 PM] [LOG] [VERA][multiplayer] transport-control-received {"role":"host","localSlot":0,"fromSlot":0,"type":"match-state"}
-[1:33:15 PM] [LOG] [VERA][multiplayer] control-dispatched {"type":"match-state","role":"host","localSlot":0,"fromSlot":0,"matchStarted":true}
-[1:33:16 PM] [LOG] [VERA][signaling] websocket-received {"type":"control","bytes":267,"slot":2}
-[1:33:16 PM] [LOG] [VERA][signaling] message-processing {"type":"control","slot":2,"dataType":"fire"}
-[1:33:16 PM] [LOG] [VERA][signaling] state-packet-decoded {"fromSlot":0,"bytes":52,"encodedBytes":72}
-[1:33:16 PM] [LOG] [VERA][multiplayer] transport-state-received {"role":"host","localSlot":0,"fromSlot":0,"bytes":52}
-[1:33:16 PM] [LOG] [VERA][adapter] packet-processing-decoded {"active":true,"role":"host","localSlot":0,"packetBytes":52,"decodedSlot":1,"sequence":88}
-[1:33:16 PM] [LOG] [VERA][multiplayer] fire-dispatched {"senderSlot":2,"payloadSlot":2,"routedSlot":2,"eventId":"2:83","weapon":"ak47"}
-[1:33:17 PM] [LOG] [VERA][adapter] shot-simulate {"remoteSlot":2,"weapon":"ak47","shooterPosition":[-61.28827981936606,-5.230847633565222,-33.82593327613593],"localPlayerPosition":[-47.25139218540866,-6.976887825342526,-48.472122855689804],"localHealth":100}
-[1:33:17 PM] [LOG] [VERA][adapter] shot-firebullet-returned {"remoteSlot":2,"localHealthAfter":100}
-[1:33:17 PM] [LOG] [VERA][adapter] player-to-bot-position-applied {"slot":2,"botName":"Player","position":[-61.46838321865194,-5.237667083740234,-33.994603971750614],"previous":{"x":-61.515193115797636,"y":-5.237667083740234,"z":-34.03843062419054},"distance":0.06412442541560112,"weapon":"ak47","incomingAlive":true,"incomingHealth":34,"aliveBefore":true,"deathAnimT":0,"rootVisible":true}
-[1:33:17 PM] [LOG] [VERA][multiplayer] fire-control-sent {"role":"host","slot":0,"eventId":"0:100","weapon":"p90"}
-[1:33:17 PM] [LOG] [VERA][multiplayer] fire-duplicate {"senderSlot":0,"eventId":"0:100"}
-[1:33:17 PM] [LOG] [VERA][multiplayer] local-state-packet-sent {"role":"host","slot":0,"tick":2250,"sequence":2250,"bytes":52,"position":[-50.72950436613316,-6.782367591370769,-44.17105523931803],"alive":true,"health":100}
-[1:33:17 PM] [LOG] [VERA][adapter] state-self-echo {"senderSlot":0,"localSlot":0}
-[1:33:18 PM] [LOG] [VERA][signaling] websocket-sent {"action":"state","bytes":100,"readyState":1}
-[1:33:18 PM] [LOG] [VERA][adapter] state-accepted {"role":"host","senderSlot":2,"payloadSlot":2,"mappedSlot":2,"sequence":2006,"position":[-61.48430633544922,-5.254611492156982,-34.010093688964844],"remoteExists":true,"rosterSlots":[2,1]}
-[1:33:18 PM] [LOG] [VERA][adapter] packet-buffered-for-remote {"slot":2,"sequence":2006,"buffered":12,"remoteMapped":true}
-[1:33:18 PM] [LOG] [VERA][multiplayer] host-remote-state-relay-sent {"role":"host","bytes":52}
-[1:33:18 PM] [LOG] [VERA][multiplayer] host-relayed-remote-states {"count":2,"remoteSlots":[2,1]}
-[1:33:18 PM] [LOG] [VERA][multiplayer] match-update-sent {"role":"host","phase":"playing","roundActive":true}
-[1:33:18 PM] [LOG] [VERA][multiplayer] transport-control-received {"role":"host","localSlot":0,"fromSlot":0,"type":"match-state"}
-[1:33:18 PM] [LOG] [VERA][multiplayer] control-dispatched {"type":"match-state","role":"host","localSlot":0,"fromSlot":0,"matchStarted":true}
-[1:33:19 PM] [LOG] [VERA][signaling] websocket-received {"type":"state","bytes":107,"slot":0}
-[1:33:19 PM] [LOG] [VERA][signaling] message-processing {"type":"state","slot":0}
-[1:33:19 PM] [LOG] [VERA][signaling] state-packet-decoded {"fromSlot":0,"bytes":52,"encodedBytes":72}
-[1:33:19 PM] [LOG] [VERA][multiplayer] transport-state-received {"role":"host","localSlot":0,"fromSlot":0,"bytes":52}
-[1:33:19 PM] [LOG] [VERA][adapter] packet-processing-decoded {"active":true,"role":"host","localSlot":0,"packetBytes":52,"decodedSlot":0,"sequence":2277}
-[1:33:20 PM] [LOG] [VERA][adapter] player-to-bot-position-applied {"slot":2,"botName":"Player","position":[-60.72044372558594,-5.149980545043945,-33.23231887817383],"previous":{"x":-60.72044372558594,"y":-5.149980545043945,"z":-33.23231887817383},"distance":0,"weapon":"ak47","incomingAlive":false,"incomingHealth":0,"aliveBefore":false,"deathAnimT":1.7172720553080256,"rootVisible":true}
-[1:33:21 PM] [LOG] [VERA][multiplayer] local-state-packet-sent {"role":"host","slot":0,"tick":2293,"sequence":2293,"bytes":52,"position":[-58.251676459919366,-6.282957175512402,-39.01457542490874],"alive":true,"health":100}
-[1:33:21 PM] [LOG] [VERA][adapter] state-self-echo {"senderSlot":0,"localSlot":0}
-[1:33:21 PM] [LOG] [VERA][signaling] websocket-sent {"action":"state","bytes":100,"readyState":1}
-[1:33:21 PM] [LOG] [VERA][adapter] state-accepted {"role":"host","senderSlot":2,"payloadSlot":2,"mappedSlot":2,"sequence":2044,"position":[-60.72044372558594,-5.149980545043945,-33.23231887817383],"remoteExists":true,"rosterSlots":[2,1]}
-[1:33:21 PM] [LOG] [VERA][adapter] packet-buffered-for-remote {"slot":2,"sequence":2044,"buffered":12,"remoteMapped":true}
-[1:33:21 PM] [LOG] [VERA][multiplayer] host-remote-state-relay-sent {"role":"host","bytes":52}
-[1:33:21 PM] [LOG] [VERA][multiplayer] host-relayed-remote-states {"count":2,"remoteSlots":[2,1]}
-[1:33:21 PM] [LOG] [VERA][multiplayer] match-update-sent {"role":"host","phase":"playing","roundActive":true}
-[1:33:21 PM] [LOG] [VERA][multiplayer] transport-control-received {"role":"host","localSlot":0,"fromSlot":0,"type":"match-state"}
-[1:33:21 PM] [LOG] [VERA][multiplayer] control-dispatched {"type":"match-state","role":"host","localSlot":0,"fromSlot":0,"matchStarted":true}
-[1:33:22 PM] [LOG] [VERA][signaling] websocket-received {"type":"state","bytes":107,"slot":0}
-[1:33:22 PM] [LOG] [VERA][signaling] message-processing {"type":"state","slot":0}
-[1:33:22 PM] [LOG] [VERA][adapter] apply-distance-rejected {"slot":2,"distance":17.479369092842447,"previous":{"x":-58.731937970376286,"y":-5.121005280316437,"z":-31.079681539368487},"incoming":[-46.8719214765986,-4.948188522467231,-18.240737384207456],"pendingJump":true}
-[1:33:22 PM] [LOG] [VERA][adapter] remote-spawn-awaiting-state {"slot":2,"position":[-42.39597602490659,-6.650296600351506,12.694993406696664],"lastSequence":2052}
-[1:33:22 PM] [WARN] THREE.WebGLRenderer: KHR_parallel_shader_compile extension not supported.
-[1:33:22 PM] [LOG] [VERA][signaling] state-packet-decoded {"fromSlot":0,"bytes":52,"encodedBytes":72}
-[1:33:22 PM] [LOG] [VERA][multiplayer] transport-state-received {"role":"host","localSlot":0,"fromSlot":0,"bytes":52}
-[1:33:22 PM] [LOG] [VERA][adapter] packet-processing-decoded {"active":true,"role":"host","localSlot":0,"packetBytes":52,"decodedSlot":2,"sequence":2323}
-[1:33:23 PM] [LOG] [VERA][adapter] player-to-bot-position-applied {"slot":2,"botName":"Player","position":[0,-4.265200138092041,35],"previous":{"x":0,"y":-4.265200138092041,"z":35},"distance":0,"weapon":"ak47","incomingAlive":true,"incomingHealth":100,"aliveBefore":true,"deathAnimT":0,"rootVisible":false}
-[1:33:24 PM] [LOG] [VERA][multiplayer] local-state-packet-sent {"role":"host","slot":0,"tick":2345,"sequence":2345,"bytes":52,"position":[-57.33117475113721,-5.4424004132903665,-33.56465963994019],"alive":true,"health":100}
-[1:33:24 PM] [LOG] [VERA][adapter] state-self-echo {"senderSlot":0,"localSlot":0}
-[1:33:24 PM] [LOG] [VERA][signaling] websocket-sent {"action":"state","bytes":100,"readyState":1}
-[1:33:24 PM] [LOG] [VERA][multiplayer] host-remote-state-relay-sent {"role":"host","bytes":52}
-[1:33:24 PM] [LOG] [VERA][multiplayer] host-relayed-remote-states {"count":1,"remoteSlots":[2]}
-[1:33:24 PM] [LOG] [VERA][adapter] state-accepted {"role":"host","senderSlot":2,"payloadSlot":2,"mappedSlot":2,"sequence":2083,"position":[-2.508269786834717,-4.265200138092041,32.158077239990234],"remoteExists":true,"rosterSlots":[2]}
-[1:33:24 PM] [LOG] [VERA][adapter] packet-buffered-for-remote {"slot":2,"sequence":2083,"buffered":12,"remoteMapped":true}
-[1:33:24 PM] [LOG] [VERA][multiplayer] fire-dispatched {"senderSlot":2,"payloadSlot":2,"routedSlot":2,"eventId":"2:88","weapon":"ak47"}
-[1:33:24 PM] [LOG] [VERA][adapter] shot-simulate {"remoteSlot":2,"weapon":"ak47","shooterPosition":[-2.4052135566247754,-4.265200138092041,32.26967027669752],"localPlayerPosition":[-58.238762883798884,-5.76908540456751,-35.500615013780994],"localHealth":100}
-[1:33:24 PM] [LOG] [VERA][adapter] shot-firebullet-returned {"remoteSlot":2,"localHealthAfter":100}
-[1:33:24 PM] [LOG] [VERA][multiplayer] match-update-sent {"role":"host","phase":"playing","roundActive":true}
-[1:33:25 PM] [LOG] [VERA][multiplayer] transport-control-received {"role":"host","localSlot":0,"fromSlot":0,"type":"match-state"}
-[1:33:25 PM] [LOG] [VERA][multiplayer] control-dispatched {"type":"match-state","role":"host","localSlot":0,"fromSlot":0,"matchStarted":true}
-[1:33:25 PM] [LOG] [VERA][signaling] websocket-received {"type":"control","bytes":268,"slot":2}
-[1:33:25 PM] [LOG] [VERA][signaling] message-processing {"type":"control","slot":2,"dataType":"fire"}
-[1:33:25 PM] [LOG] [VERA][signaling] state-packet-decoded {"fromSlot":0,"bytes":52,"encodedBytes":72}
-[1:33:25 PM] [LOG] [VERA][multiplayer] transport-state-received {"role":"host","localSlot":0,"fromSlot":0,"bytes":52}
-[1:33:25 PM] [LOG] [VERA][adapter] packet-processing-decoded {"active":true,"role":"host","localSlot":0,"packetBytes":52,"decodedSlot":2,"sequence":2373}
-[1:33:26 PM] [LOG] [VERA][adapter] player-to-bot-position-applied {"slot":2,"botName":"Player","position":[-2.5926616191864014,-4.265200138092041,32.06669235229492],"previous":{"x":-2.5926616191864014,"y":-4.265200138092041,"z":32.06669235229492},"distance":0,"weapon":"ak47","incomingAlive":true,"incomingHealth":100,"aliveBefore":true,"deathAnimT":0,"rootVisible":false}
-[1:33:27 PM] [LOG] [VERA][multiplayer] local-state-packet-sent {"role":"host","slot":0,"tick":2395,"sequence":2395,"bytes":52,"position":[-60.5860284484554,-4.265199993133545,-27.25711441346243],"alive":true,"health":100}
-[1:33:27 PM] [LOG] [VERA][adapter] state-self-echo {"senderSlot":0,"localSlot":0}
-[1:33:27 PM] [LOG] [VERA][signaling] websocket-sent {"action":"state","bytes":100,"readyState":1}
-[1:33:27 PM] [LOG] [VERA][multiplayer] host-remote-state-relay-sent {"role":"host","bytes":52}
-[1:33:27 PM] [LOG] [VERA][multiplayer] host-relayed-remote-states {"count":1,"remoteSlots":[2]}
-[1:33:27 PM] [LOG] [VERA][adapter] state-accepted {"role":"host","senderSlot":2,"payloadSlot":2,"mappedSlot":2,"sequence":2131,"position":[-2.5926616191864014,-4.265200138092041,32.06669235229492],"remoteExists":true,"rosterSlots":[2]}
-[1:33:27 PM] [LOG] [VERA][adapter] packet-buffered-for-remote {"slot":2,"sequence":2131,"buffered":12,"remoteMapped":true}
-[1:33:27 PM] [LOG] [VERA][multiplayer] fire-dispatched {"senderSlot":2,"payloadSlot":2,"routedSlot":2,"eventId":"2:107","weapon":"ak47"}
-[1:33:27 PM] [LOG] [VERA][adapter] shot-simulate {"remoteSlot":2,"weapon":"ak47","shooterPosition":[-2.5926616191864014,-4.265200138092041,32.06669235229492],"localPlayerPosition":[-59.43113846057698,-4.265199993133545,-22.629971791823905],"localHealth":100}
-[1:33:27 PM] [LOG] [VERA][adapter] shot-firebullet-returned {"remoteSlot":2,"localHealthAfter":100}
-[1:33:28 PM] [LOG] [VERA][multiplayer] transport-control-received {"role":"host","localSlot":0,"fromSlot":2,"type":"fire","eventId":"2:109"}
-[1:33:28 PM] [LOG] [VERA][multiplayer] control-dispatched {"type":"fire","role":"host","localSlot":0,"fromSlot":2,"payloadSlot":2,"matchStarted":true}
-[1:33:28 PM] [LOG] [VERA][multiplayer] match-update-sent {"role":"host","phase":"playing","roundActive":true}
-[1:33:28 PM] [LOG] [VERA][signaling] websocket-received {"type":"state","bytes":107,"slot":0}
-[1:33:28 PM] [LOG] [VERA][signaling] message-processing {"type":"state","slot":0}
-[1:33:28 PM] [LOG] [VERA][signaling] state-packet-decoded {"fromSlot":0,"bytes":52,"encodedBytes":72}
-[1:33:28 PM] [LOG] [VERA][multiplayer] transport-state-received {"role":"host","localSlot":0,"fromSlot":0,"bytes":52}
-[1:33:28 PM] [LOG] [VERA][adapter] packet-processing-decoded {"active":true,"role":"host","localSlot":0,"packetBytes":52,"decodedSlot":0,"sequence":2420}
-[1:33:29 PM] [LOG] [VERA][adapter] player-to-bot-position-applied {"slot":2,"botName":"Player","position":[-2.5926616191864014,-4.265200138092041,32.06669235229492],"previous":{"x":-2.5926616191864014,"y":-4.265200138092041,"z":32.06669235229492},"distance":0,"weapon":"ak47","incomingAlive":true,"incomingHealth":100,"aliveBefore":true,"deathAnimT":0,"rootVisible":true}
-[1:33:30 PM] [LOG] [VERA][multiplayer] local-state-packet-sent {"role":"host","slot":0,"tick":2437,"sequence":2437,"bytes":52,"position":[-52.38672373771736,-4.570000026702881,-11.128335639252944],"alive":true,"health":100}
-[1:33:30 PM] [LOG] [VERA][adapter] state-self-echo {"senderSlot":0,"localSlot":0}
-[1:33:30 PM] [LOG] [VERA][signaling] websocket-sent {"action":"state","bytes":100,"readyState":1}
-[1:33:30 PM] [LOG] [VERA][multiplayer] host-remote-state-relay-sent {"role":"host","bytes":52}
-[1:33:30 PM] [LOG] [VERA][multiplayer] host-relayed-remote-states {"count":1,"remoteSlots":[2]}
-[1:33:31 PM] [LOG] [VERA][multiplayer] match-update-sent {"role":"host","phase":"playing","roundActive":true}
-[1:33:31 PM] [LOG] [VERA][multiplayer] transport-control-received {"role":"host","localSlot":0,"fromSlot":0,"type":"match-state"}
-[1:33:31 PM] [LOG] [VERA][multiplayer] control-dispatched {"type":"match-state","role":"host","localSlot":0,"fromSlot":0,"matchStarted":true}
-[1:33:31 PM] [LOG] [VERA][adapter] state-accepted {"role":"host","senderSlot":2,"payloadSlot":2,"mappedSlot":2,"sequence":2174,"position":[-8.261813163757324,-4.265200138092041,33.411224365234375],"remoteExists":true,"rosterSlots":[2]}
-[1:33:31 PM] [LOG] [VERA][adapter] packet-buffered-for-remote {"slot":2,"sequence":2174,"buffered":12,"remoteMapped":true}
-[1:33:31 PM] [LOG] [VERA][signaling] websocket-received {"type":"state","bytes":107,"slot":0}
-[1:33:31 PM] [LOG] [VERA][signaling] message-processing {"type":"state","slot":0}
-[1:33:32 PM] [LOG] [VERA][signaling] state-packet-decoded {"fromSlot":2,"bytes":52,"encodedBytes":72}
-[1:33:32 PM] [LOG] [VERA][multiplayer] transport-state-received {"role":"host","localSlot":0,"fromSlot":2,"bytes":52}
-[1:33:32 PM] [LOG] [VERA][adapter] packet-processing-decoded {"active":true,"role":"host","localSlot":0,"packetBytes":52,"decodedSlot":2,"sequence":2179}
-[1:33:32 PM] [LOG] [VERA][adapter] player-to-bot-position-applied {"slot":2,"botName":"Player","position":[-11.553955864261937,-4.163599967956543,31.98444162832724],"previous":{"x":-11.260865353429086,"y":-4.163599967956543,"z":32.17289822600607},"distance":0.34845076660690777,"weapon":"ak47","incomingAlive":true,"incomingHealth":100,"aliveBefore":true,"deathAnimT":0,"rootVisible":true}
-[1:33:33 PM] [LOG] [VERA][multiplayer] local-state-packet-sent {"role":"host","slot":0,"tick":2484,"sequence":2484,"bytes":52,"position":[-41.230148175219924,-3.422740603841709,2.570828114032304],"alive":true,"health":100}
-[1:33:33 PM] [LOG] [VERA][adapter] state-self-echo {"senderSlot":0,"localSlot":0}
-[1:33:33 PM] [LOG] [VERA][signaling] websocket-sent {"action":"state","bytes":100,"readyState":1}
-[1:33:33 PM] [LOG] [VERA][multiplayer] host-remote-state-relay-sent {"role":"host","bytes":52}
-[1:33:33 PM] [LOG] [VERA][multiplayer] host-relayed-remote-states {"count":1,"remoteSlots":[2]}
-[1:33:34 PM] [LOG] [VERA][multiplayer] transport-control-received {"role":"host","localSlot":0,"fromSlot":0,"type":"match-state"}
-[1:33:34 PM] [LOG] [VERA][multiplayer] control-dispatched {"type":"match-state","role":"host","localSlot":0,"fromSlot":0,"matchStarted":true}
-[1:33:34 PM] [LOG] [VERA][multiplayer] match-update-sent {"role":"host","phase":"playing","roundActive":true}
-[1:33:34 PM] [LOG] [VERA][signaling] websocket-received {"type":"state","bytes":107,"slot":2}
-[1:33:34 PM] [LOG] [VERA][signaling] message-processing {"type":"state","slot":2}
-[1:33:34 PM] [LOG] [VERA][adapter] state-accepted {"role":"host","senderSlot":2,"payloadSlot":2,"mappedSlot":2,"sequence":2216,"position":[-24.12777328491211,-5.1746039390563965,30.835281372070312],"remoteExists":true,"rosterSlots":[2]}
-[1:33:34 PM] [LOG] [VERA][adapter] packet-buffered-for-remote {"slot":2,"sequence":2216,"buffered":12,"remoteMapped":true}
-[1:33:35 PM] [LOG] [VERA][signaling] state-packet-decoded {"fromSlot":2,"bytes":52,"encodedBytes":72}
-[1:33:35 PM] [LOG] [VERA][multiplayer] transport-state-received {"role":"host","localSlot":0,"fromSlot":2,"bytes":52}
-[1:33:35 PM] [LOG] [VERA][adapter] packet-processing-decoded {"active":true,"role":"host","localSlot":0,"packetBytes":52,"decodedSlot":2,"sequence":2225}
-[1:33:35 PM] [LOG] [VERA][adapter] player-to-bot-position-applied {"slot":2,"botName":"Player","position":[-26.402532820411835,-6.661523469554584,29.34275340835424],"previous":{"x":-26.384763896839743,"y":-6.661162228076615,"z":29.439533153997615},"distance":0.09839809097290698,"weapon":"ak47","incomingAlive":true,"incomingHealth":100,"aliveBefore":true,"deathAnimT":0,"rootVisible":true}
-[1:33:36 PM] [LOG] [VERA][multiplayer] local-state-packet-sent {"role":"host","slot":0,"tick":2540,"sequence":2540,"bytes":52,"position":[-36.12085803894183,-6.702466262504351,16.0189370621106],"alive":true,"health":100}
-[1:33:36 PM] [LOG] [VERA][adapter] state-self-echo {"senderSlot":0,"localSlot":0}
-[1:33:36 PM] [LOG] [VERA][signaling] websocket-sent {"action":"state","bytes":100,"readyState":1}
-[1:33:36 PM] [LOG] [VERA][multiplayer] host-remote-state-relay-sent {"role":"host","bytes":52}
-[1:33:36 PM] [LOG] [VERA][multiplayer] host-relayed-remote-states {"count":1,"remoteSlots":[2]}
-[1:33:37 PM] [LOG] [VERA][multiplayer] transport-control-received {"role":"host","localSlot":0,"fromSlot":0,"type":"match-state"}
-[1:33:37 PM] [LOG] [VERA][multiplayer] control-dispatched {"type":"match-state","role":"host","localSlot":0,"fromSlot":0,"matchStarted":true}
-[1:33:37 PM] [LOG] [VERA][signaling] websocket-received {"type":"state","bytes":107,"slot":0}
-[1:33:37 PM] [LOG] [VERA][signaling] message-processing {"type":"state","slot":0}
-[1:33:37 PM] [LOG] [VERA][adapter] state-accepted {"role":"host","senderSlot":2,"payloadSlot":2,"mappedSlot":2,"sequence":2258,"position":[-28.54579734802246,-6.614351272583008,20.438016891479492],"remoteExists":true,"rosterSlots":[2]}
-[1:33:37 PM] [LOG] [VERA][adapter] packet-buffered-for-remote {"slot":2,"sequence":2258,"buffered":12,"remoteMapped":true}
-[1:33:37 PM] [LOG] [VERA][multiplayer] match-update-sent {"role":"host","phase":"playing","roundActive":true}
-[1:33:37 PM] [LOG] [VERA][multiplayer] fire-dispatched {"senderSlot":2,"payloadSlot":2,"routedSlot":2,"eventId":"2:118","weapon":"ak47"}
-[1:33:37 PM] [LOG] [VERA][adapter] shot-simulate {"remoteSlot":2,"weapon":"ak47","shooterPosition":[-28.537566240899736,-6.614351272583008,20.42083725927803],"localPlayerPosition":[-29.309445942553364,-6.545360554605263,18.758872545133283],"localHealth":100}
-[1:33:37 PM] [LOG] [VERA][adapter] shot-firebullet-returned {"remoteSlot":2,"localHealthAfter":100}
-[1:33:37 PM] [LOG] [VERA][multiplayer] fire-control-sent {"role":"host","slot":0,"eventId":"0:123","weapon":"p90"}
-[1:33:37 PM] [LOG] [VERA][multiplayer] fire-duplicate {"senderSlot":0,"eventId":"0:123"}
-[1:33:38 PM] [LOG] [VERA][signaling] state-packet-decoded {"fromSlot":2,"bytes":52,"encodedBytes":72}
-[1:33:38 PM] [LOG] [VERA][multiplayer] transport-state-received {"role":"host","localSlot":0,"fromSlot":2,"bytes":52}
-[1:33:38 PM] [LOG] [VERA][adapter] packet-processing-decoded {"active":true,"role":"host","localSlot":0,"packetBytes":52,"decodedSlot":2,"sequence":2264}
-[1:33:38 PM] [LOG] [VERA][adapter] player-to-bot-position-applied {"slot":2,"botName":"Player","position":[-28.281063298327457,-6.566385827733118,19.89966149538349],"previous":{"x":-28.262658984157913,"y":-6.5635443620897105,"z":19.858121295298535},"distance":0.04552341079216416,"weapon":"ak47","incomingAlive":true,"incomingHealth":66,"aliveBefore":true,"deathAnimT":0,"rootVisible":true}
-[1:33:39 PM] [LOG] [VERA][multiplayer] local-state-packet-sent {"role":"host","slot":0,"tick":2585,"sequence":2585,"bytes":52,"position":[-30.69305154451063,-6.497389167852667,15.855387463701918],"alive":true,"health":73}
-[1:33:39 PM] [LOG] [VERA][adapter] state-self-echo {"senderSlot":0,"localSlot":0}
-[1:33:39 PM] [LOG] [VERA][signaling] websocket-sent {"action":"state","bytes":100,"readyState":1}
-[1:33:39 PM] [LOG] [VERA][multiplayer] host-remote-state-relay-sent {"role":"host","bytes":52}
-[1:33:39 PM] [LOG] [VERA][multiplayer] host-relayed-remote-states {"count":1,"remoteSlots":[2]}
-[1:33:40 PM] [LOG] [VERA][multiplayer] transport-control-received {"role":"host","localSlot":0,"fromSlot":0,"type":"match-state"}
-[1:33:40 PM] [LOG] [VERA][multiplayer] control-dispatched {"type":"match-state","role":"host","localSlot":0,"fromSlot":0,"matchStarted":true}
-[1:33:40 PM] [LOG] [VERA][signaling] websocket-received {"type":"state","bytes":107,"slot":0}
-[1:33:40 PM] [LOG] [VERA][signaling] message-processing {"type":"state","slot":0}
-[1:33:40 PM] [LOG] [VERA][adapter] state-accepted {"role":"host","senderSlot":2,"payloadSlot":2,"mappedSlot":2,"sequence":2296,"position":[-30.07178497314453,-6.552659511566162,19.249671936035156],"remoteExists":true,"rosterSlots":[2]}
-[1:33:40 PM] [LOG] [VERA][adapter] packet-buffered-for-remote {"slot":2,"sequence":2296,"buffered":12,"remoteMapped":true}
-[1:33:40 PM] [LOG] [VERA][multiplayer] match-update-sent {"role":"host","phase":"playing","roundActive":true}
-[1:33:41 PM] [LOG] [VERA][signaling] state-packet-decoded {"fromSlot":2,"bytes":52,"encodedBytes":72}
-[1:33:41 PM] [LOG] [VERA][multiplayer] transport-state-received {"role":"host","localSlot":0,"fromSlot":2,"bytes":52}
-[1:33:41 PM] [LOG] [VERA][adapter] packet-processing-decoded {"active":true,"role":"host","localSlot":0,"packetBytes":52,"decodedSlot":2,"sequence":2304}
-[1:33:41 PM] [LOG] [VERA][adapter] player-to-bot-position-applied {"slot":2,"botName":"Player","position":[-30.866544524176184,-6.565356320044659,18.065020279810227],"previous":{"x":-30.883193245138887,"y":-6.571822162408307,"z":17.992292965240164},"distance":0.07488824548444417,"weapon":"ak47","incomingAlive":true,"incomingHealth":83,"aliveBefore":true,"deathAnimT":0,"rootVisible":true}
-[1:33:42 PM] [LOG] [VERA][multiplayer] fire-control-sent {"role":"host","slot":0,"eventId":"0:139","weapon":"p90"}
-[1:33:42 PM] [LOG] [VERA][multiplayer] fire-duplicate {"senderSlot":0,"eventId":"0:139"}
-[1:33:42 PM] [LOG] [VERA][multiplayer] local-state-packet-sent {"role":"host","slot":0,"tick":2631,"sequence":2631,"bytes":52,"position":[-39.90534711490155,-6.703599784851074,13.531173013085823],"alive":true,"health":73}
-[1:33:42 PM] [LOG] [VERA][adapter] state-self-echo {"senderSlot":0,"localSlot":0}
-[1:33:42 PM] [LOG] [VERA][signaling] websocket-sent {"action":"control","bytes":260,"readyState":1}
-[1:33:42 PM] [LOG] [VERA][multiplayer] fire-dispatched {"senderSlot":2,"payloadSlot":2,"routedSlot":2,"eventId":"2:135","weapon":"ak47"}
-[1:33:42 PM] [LOG] [VERA][adapter] shot-simulate {"remoteSlot":2,"weapon":"ak47","shooterPosition":[-32.72930837228107,-6.608409378141497,18.362796348717648],"localPlayerPosition":[-41.342136950065814,-6.398781430564193,12.191963067122037],"localHealth":73}
-[1:33:42 PM] [LOG] [VERA][adapter] shot-firebullet-returned {"remoteSlot":2,"localHealthAfter":73}
-[1:33:43 PM] [LOG] [VERA][multiplayer] host-remote-state-relay-sent {"role":"host","bytes":52}
-[1:33:43 PM] [LOG] [VERA][multiplayer] host-relayed-remote-states {"count":1,"remoteSlots":[2]}
-[1:33:43 PM] [LOG] [VERA][multiplayer] transport-control-received {"role":"host","localSlot":0,"fromSlot":0,"type":"fire","eventId":"0:148"}
-[1:33:43 PM] [LOG] [VERA][multiplayer] control-dispatched {"type":"fire","role":"host","localSlot":0,"fromSlot":0,"payloadSlot":0,"matchStarted":true}
-[1:33:43 PM] [LOG] [VERA][signaling] websocket-received {"type":"control","bytes":266,"slot":0}
-[1:33:43 PM] [LOG] [VERA][signaling] message-processing {"type":"control","slot":0,"dataType":"fire"}
-[1:33:43 PM] [LOG] [VERA][multiplayer] match-update-sent {"role":"host","phase":"playing","roundActive":true}
-[1:33:43 PM] [LOG] [VERA][adapter] state-accepted {"role":"host","senderSlot":2,"payloadSlot":2,"mappedSlot":2,"sequence":2341,"position":[-34.30947494506836,-6.597578048706055,18.895601272583008],"remoteExists":true,"rosterSlots":[2]}
-[1:33:43 PM] [LOG] [VERA][adapter] packet-buffered-for-remote {"slot":2,"sequence":2341,"buffered":12,"remoteMapped":true}
-[1:33:44 PM] [LOG] [VERA][signaling] state-packet-decoded {"fromSlot":0,"bytes":52,"encodedBytes":72}
-[1:33:44 PM] [LOG] [VERA][multiplayer] transport-state-received {"role":"host","localSlot":0,"fromSlot":0,"bytes":52}
-[1:33:44 PM] [LOG] [VERA][adapter] packet-processing-decoded {"active":true,"role":"host","localSlot":0,"packetBytes":52,"decodedSlot":0,"sequence":2653}
-[1:33:44 PM] [LOG] [VERA][adapter] player-to-bot-position-applied {"slot":2,"botName":"Player","position":[-33.90521165191482,-6.636085452407975,18.28949594966796],"previous":{"x":-33.901551374954806,"y":-6.635206139304922,"z":18.301277486621455},"distance":0.012368323732171069,"weapon":"ak47","incomingAlive":true,"incomingHealth":66,"aliveBefore":true,"deathAnimT":0,"rootVisible":true}
-[1:33:45 PM] [LOG] [VERA][multiplayer] local-state-packet-sent {"role":"host","slot":0,"tick":2671,"sequence":2671,"bytes":52,"position":[-36.04581574794797,-6.701678761339762,15.656566395802278],"alive":true,"health":19}
-[1:33:45 PM] [LOG] [VERA][adapter] state-self-echo {"senderSlot":0,"localSlot":0}
-[1:33:45 PM] [LOG] [VERA][multiplayer] melee-control-sent {"role":"host","slot":0,"eventId":"0:150","weapon":"knife"}
-[1:33:45 PM] [LOG] [VERA][multiplayer] melee-duplicate {"senderSlot":0,"eventId":"0:150"}
-[1:33:45 PM] [LOG] [VERA][signaling] websocket-sent {"action":"state","bytes":100,"readyState":1}
-[1:33:45 PM] [LOG] [VERA][multiplayer] fire-dispatched {"senderSlot":2,"payloadSlot":2,"routedSlot":2,"eventId":"2:159","weapon":"ak47"}
-[1:33:45 PM] [LOG] [VERA][adapter] shot-simulate {"remoteSlot":2,"weapon":"ak47","shooterPosition":[-34.425187372432106,-6.599452449344249,18.890259264577274],"localPlayerPosition":[-34.53348081017109,-6.691625337581967,17.558826973396815],"localHealth":19}
-[1:33:45 PM] [LOG] [VERA][adapter] shot-firebullet-returned {"remoteSlot":2,"localHealthAfter":-8}
-[1:33:45 PM] [WARN] THREE.WebGLRenderer: KHR_parallel_shader_compile extension not supported.
-[1:33:46 PM] [LOG] [VERA][multiplayer] host-remote-state-relay-sent {"role":"host","bytes":52}
-[1:33:46 PM] [LOG] [VERA][multiplayer] host-relayed-remote-states {"count":1,"remoteSlots":[2]}
-[1:33:46 PM] [LOG] [VERA][signaling] websocket-received {"type":"state","bytes":107,"slot":0}
-[1:33:46 PM] [LOG] [VERA][signaling] message-processing {"type":"state","slot":0}
-[1:33:46 PM] [LOG] [VERA][multiplayer] transport-control-received {"role":"host","localSlot":0,"fromSlot":0,"type":"match-state"}
-[1:33:46 PM] [LOG] [VERA][multiplayer] control-dispatched {"type":"match-state","role":"host","localSlot":0,"fromSlot":0,"matchStarted":true}
-[1:33:46 PM] [LOG] [VERA][multiplayer] match-update-sent {"role":"host","phase":"playing","roundActive":true}
-[1:33:46 PM] [LOG] [VERA][adapter] state-accepted {"role":"host","senderSlot":2,"payloadSlot":2,"mappedSlot":2,"sequence":2376,"position":[-34.36765670776367,-6.598339557647705,18.895601272583008],"remoteExists":true,"rosterSlots":[2]}
-[1:33:46 PM] [LOG] [VERA][adapter] packet-buffered-for-remote {"slot":2,"sequence":2376,"buffered":12,"remoteMapped":true}
-[1:33:47 PM] [LOG] [VERA][signaling] state-packet-decoded {"fromSlot":0,"bytes":52,"encodedBytes":72}
-[1:33:47 PM] [LOG] [VERA][multiplayer] transport-state-received {"role":"host","localSlot":0,"fromSlot":0,"bytes":52}
-[1:33:47 PM] [LOG] [VERA][adapter] packet-processing-decoded {"active":true,"role":"host","localSlot":0,"packetBytes":52,"decodedSlot":2,"sequence":2692}
-[1:33:47 PM] [LOG] [VERA][adapter] player-to-bot-position-applied {"slot":2,"botName":"Player","position":[-34.21469267868533,-6.600408554077148,18.844145533032783],"previous":{"x":-34.21588743723826,"y":-6.600408554077148,"z":18.84446250884425},"distance":0.0012360912849973319,"weapon":"ak47","incomingAlive":true,"incomingHealth":66,"aliveBefore":true,"deathAnimT":0,"rootVisible":true}
-[1:33:48 PM] [LOG] [VERA][multiplayer] local-state-packet-sent {"role":"host","slot":0,"tick":2722,"sequence":2722,"bytes":52,"position":[-34.53348081017109,-6.691625337581967,17.558826973396815],"alive":false,"health":-8}
-[1:33:48 PM] [LOG] [VERA][adapter] state-self-echo {"senderSlot":0,"localSlot":0}
-[1:33:48 PM] [LOG] [VERA][signaling] websocket-sent {"action":"state","bytes":100,"readyState":1}
-[1:33:49 PM] [LOG] [VERA][multiplayer] host-remote-state-relay-sent {"role":"host","bytes":52}
-[1:33:49 PM] [LOG] [VERA][multiplayer] host-relayed-remote-states {"count":1,"remoteSlots":[2]}
-[1:33:49 PM] [LOG] [VERA][signaling] websocket-received {"type":"state","bytes":107,"slot":2}
-[1:33:49 PM] [LOG] [VERA][signaling] message-processing {"type":"state","slot":2}
-[1:33:49 PM] [LOG] [VERA][multiplayer] transport-control-received {"role":"host","localSlot":0,"fromSlot":0,"type":"match-state"}
-[1:33:49 PM] [LOG] [VERA][multiplayer] control-dispatched {"type":"match-state","role":"host","localSlot":0,"fromSlot":0,"matchStarted":true}
-[1:33:49 PM] [LOG] [VERA][adapter] state-accepted {"role":"host","senderSlot":2,"payloadSlot":2,"mappedSlot":2,"sequence":2402,"position":[-39.667667388916016,-4.921542644500732,10.584759712219238],"remoteExists":true,"rosterSlots":[2]}
-[1:33:49 PM] [LOG] [VERA][adapter] packet-buffered-for-remote {"slot":2,"sequence":2402,"buffered":12,"remoteMapped":true}
-[1:33:49 PM] [LOG] [VERA][multiplayer] match-update-sent {"role":"host","phase":"playing","roundActive":true}
-[1:33:50 PM] [LOG] [VERA][signaling] state-packet-decoded {"fromSlot":0,"bytes":52,"encodedBytes":72}
-[1:33:50 PM] [LOG] [VERA][multiplayer] transport-state-received {"role":"host","localSlot":0,"fromSlot":0,"bytes":52}
-[1:33:50 PM] [LOG] [VERA][adapter] packet-processing-decoded {"active":true,"role":"host","localSlot":0,"packetBytes":52,"decodedSlot":2,"sequence":2738}
-[1:33:50 PM] [LOG] [VERA][adapter] player-to-bot-position-applied {"slot":2,"botName":"Player","position":[-38.85555366041974,-4.8076008150132825,9.21175095401921],"previous":{"x":-38.84829797259362,"y":-4.811706546204205,"z":9.199483961970254},"distance":0.014831760798076047,"weapon":"ak47","incomingAlive":true,"incomingHealth":66,"aliveBefore":true,"deathAnimT":0,"rootVisible":true}
-[1:33:51 PM] [LOG] [VERA][multiplayer] local-state-packet-sent {"role":"host","slot":0,"tick":2761,"sequence":2761,"bytes":52,"position":[-50.210484512075745,-6.898699275750133,-47.79031490906367],"alive":true,"health":100}
-[1:33:51 PM] [LOG] [VERA][adapter] state-self-echo {"senderSlot":0,"localSlot":0}
-[1:33:51 PM] [LOG] [VERA][signaling] websocket-sent {"action":"state","bytes":100,"readyState":1}
-[1:33:52 PM] [LOG] [VERA][multiplayer] host-remote-state-relay-sent {"role":"host","bytes":52}
-[1:33:52 PM] [LOG] [VERA][multiplayer] host-relayed-remote-states {"count":1,"remoteSlots":[2]}
-[1:33:52 PM] [LOG] [VERA][signaling] websocket-received {"type":"state","bytes":107,"slot":2}
-[1:33:52 PM] [LOG] [VERA][signaling] message-processing {"type":"state","slot":2}
-[1:33:52 PM] [LOG] [VERA][multiplayer] transport-control-received {"role":"host","localSlot":0,"fromSlot":0,"type":"match-state"}
-[1:33:52 PM] [LOG] [VERA][multiplayer] control-dispatched {"type":"match-state","role":"host","localSlot":0,"fromSlot":0,"matchStarted":true}
-[1:33:52 PM] [LOG] [VERA][adapter] state-accepted {"role":"host","senderSlot":2,"payloadSlot":2,"mappedSlot":2,"sequence":2441,"position":[-38.41253662109375,-4.468400001525879,8.462766647338867],"remoteExists":true,"rosterSlots":[2]}
-[1:33:52 PM] [LOG] [VERA][adapter] packet-buffered-for-remote {"slot":2,"sequence":2441,"buffered":12,"remoteMapped":true}
-[1:33:52 PM] [LOG] [VERA][multiplayer] match-update-sent {"role":"host","phase":"playing","roundActive":true}
-[1:33:53 PM] [LOG] [VERA][adapter] player-to-bot-position-applied {"slot":2,"botName":"Player","position":[-38.41253662109375,-4.468400001525879,8.462766647338867],"previous":{"x":-38.41253662109375,"y":-4.468400001525879,"z":8.462766647338867},"distance":0,"weapon":"ak47","incomingAlive":true,"incomingHealth":66,"aliveBefore":true,"deathAnimT":0,"rootVisible":true}
-[1:33:53 PM] [LOG] [VERA][signaling] state-packet-decoded {"fromSlot":0,"bytes":52,"encodedBytes":72}
-[1:33:53 PM] [LOG] [VERA][multiplayer] transport-state-received {"role":"host","localSlot":0,"fromSlot":0,"bytes":52}
-[1:33:53 PM] [LOG] [VERA][adapter] packet-processing-decoded {"active":true,"role":"host","localSlot":0,"packetBytes":52,"decodedSlot":0,"sequence":2782}
-[1:33:54 PM] [WARN] THREE.WebGLRenderer: KHR_parallel_shader_compile extension not supported.
-[1:33:54 PM] [LOG] [VERA][multiplayer] local-state-packet-sent {"role":"host","slot":0,"tick":2803,"sequence":2803,"bytes":52,"position":[-51.15757494762866,-6.780753963610841,-43.59976792148044],"alive":true,"health":100}
-[1:33:54 PM] [LOG] [VERA][adapter] state-self-echo {"senderSlot":0,"localSlot":0}
-[1:33:54 PM] [LOG] [VERA][signaling] websocket-sent {"action":"state","bytes":100,"readyState":1}
-[1:33:55 PM] [LOG] [VERA][multiplayer] host-remote-state-relay-sent {"role":"host","bytes":52}
-[1:33:55 PM] [LOG] [VERA][multiplayer] host-relayed-remote-states {"count":1,"remoteSlots":[2]}
-[1:33:55 PM] [LOG] [VERA][signaling] websocket-received {"type":"state","bytes":107,"slot":2}
-[1:33:55 PM] [LOG] [VERA][signaling] message-processing {"type":"state","slot":2}
-[1:33:55 PM] [LOG] [VERA][adapter] state-accepted {"role":"host","senderSlot":2,"payloadSlot":2,"mappedSlot":2,"sequence":2483,"position":[-40.89839553833008,-4.3206400871276855,1.691188931465149],"remoteExists":true,"rosterSlots":[2]}
-[1:33:55 PM] [LOG] [VERA][adapter] packet-buffered-for-remote {"slot":2,"sequence":2483,"buffered":12,"remoteMapped":true}
-[1:33:55 PM] [LOG] [VERA][multiplayer] transport-control-received {"role":"host","localSlot":0,"fromSlot":0,"type":"match-state"}
-[1:33:55 PM] [LOG] [VERA][multiplayer] control-dispatched {"type":"match-state","role":"host","localSlot":0,"fromSlot":0,"matchStarted":true}
-[1:33:56 PM] [LOG] [VERA][multiplayer] match-update-sent {"role":"host","phase":"playing","roundActive":true}
-[1:33:56 PM] [LOG] [VERA][adapter] player-to-bot-position-applied {"slot":2,"botName":"Player","position":[-42.06250194497202,-4.265200138092041,0.448483520378396],"previous":{"x":-42.017026504716334,"y":-4.265200138092041,"z":0.5006701077613391},"distance":0.06922034071807225,"weapon":"galil","incomingAlive":true,"incomingHealth":66,"aliveBefore":true,"deathAnimT":0,"rootVisible":true}
-[1:33:56 PM] [LOG] [VERA][signaling] state-packet-decoded {"fromSlot":0,"bytes":52,"encodedBytes":72}
-[1:33:56 PM] [LOG] [VERA][multiplayer] transport-state-received {"role":"host","localSlot":0,"fromSlot":0,"bytes":52}
-[1:33:56 PM] [LOG] [VERA][adapter] packet-processing-decoded {"active":true,"role":"host","localSlot":0,"packetBytes":52,"decodedSlot":2,"sequence":2824}
-[1:33:57 PM] [LOG] [VERA][multiplayer] local-state-packet-sent {"role":"host","slot":0,"tick":2853,"sequence":2853,"bytes":52,"position":[-57.91439439379032,-4.446023148905918,-28.777180987907546],"alive":true,"health":100}
-[1:33:57 PM] [LOG] [VERA][adapter] state-self-echo {"senderSlot":0,"localSlot":0}
-[1:33:57 PM] [LOG] [VERA][signaling] websocket-sent {"action":"state","bytes":100,"readyState":1}
-[1:33:58 PM] [LOG] [VERA][multiplayer] host-remote-state-relay-sent {"role":"host","bytes":52}
-[1:33:58 PM] [LOG] [VERA][multiplayer] host-relayed-remote-states {"count":1,"remoteSlots":[2]}
-[1:33:58 PM] [LOG] [VERA][signaling] websocket-received {"type":"state","bytes":107,"slot":0}
-[1:33:58 PM] [LOG] [VERA][signaling] message-processing {"type":"state","slot":0}
-[1:33:58 PM] [LOG] [VERA][adapter] state-accepted {"role":"host","senderSlot":2,"payloadSlot":2,"mappedSlot":2,"sequence":2531,"position":[-48.7775764465332,-4.265200138092041,-4.820822715759277],"remoteExists":true,"rosterSlots":[2]}
-[1:33:58 PM] [LOG] [VERA][adapter] packet-buffered-for-remote {"slot":2,"sequence":2531,"buffered":12,"remoteMapped":true}
-[1:33:59 PM] [LOG] [VERA][multiplayer] match-update-sent {"role":"host","phase":"playing","roundActive":true}
-[1:33:59 PM] [LOG] [VERA][multiplayer] transport-control-received {"role":"host","localSlot":0,"fromSlot":0,"type":"match-state"}
-[1:33:59 PM] [LOG] [VERA][multiplayer] control-dispatched {"type":"match-state","role":"host","localSlot":0,"fromSlot":0,"matchStarted":true}
-[1:33:59 PM] [LOG] [VERA][adapter] player-to-bot-position-applied {"slot":2,"botName":"Player","position":[-48.7775764465332,-4.265200138092041,-4.820822715759277],"previous":{"x":-48.7775764465332,"y":-4.265200138092041,"z":-4.820822715759277},"distance":0,"weapon":"galil","incomingAlive":true,"incomingHealth":66,"aliveBefore":true,"deathAnimT":0,"rootVisible":true}
-[1:33:59 PM] [LOG] [VERA][signaling] state-packet-decoded {"fromSlot":2,"bytes":52,"encodedBytes":72}
-[1:33:59 PM] [LOG] [VERA][multiplayer] transport-state-received {"role":"host","localSlot":0,"fromSlot":2,"bytes":52}
-[1:33:59 PM] [LOG] [VERA][adapter] packet-processing-decoded {"active":true,"role":"host","localSlot":0,"packetBytes":52,"decodedSlot":2,"sequence":2539}
-[1:33:59 PM] [LOG] [VERA][multiplayer] fire-dispatched {"senderSlot":2,"payloadSlot":2,"routedSlot":2,"eventId":"2:165","weapon":"galil"}
-[1:33:59 PM] [LOG] [VERA][adapter] shot-simulate {"remoteSlot":2,"weapon":"galil","shooterPosition":[-49.6040005279186,-4.265200138092041,-4.3449062069413635],"localPlayerPosition":[-59.35838360786138,-4.341703371868698,-21.453946167525004],"localHealth":100}
-[1:33:59 PM] [LOG] [VERA][adapter] shot-firebullet-returned {"remoteSlot":2,"localHealthAfter":100}
-[1:34:00 PM] [LOG] [VERA][multiplayer] local-state-packet-sent {"role":"host","slot":0,"tick":2895,"sequence":2895,"bytes":52,"position":[-58.745683101785175,-4.26536269360986,-26.48177373354219],"alive":true,"health":100}
-[1:34:00 PM] [LOG] [VERA][adapter] state-self-echo {"senderSlot":0,"localSlot":0}
-[1:34:00 PM] [LOG] [VERA][signaling] websocket-sent {"action":"state","bytes":100,"readyState":1}
-[1:34:01 PM] [LOG] [VERA][multiplayer] host-remote-state-relay-sent {"role":"host","bytes":52}
-[1:34:01 PM] [LOG] [VERA][multiplayer] host-relayed-remote-states {"count":1,"remoteSlots":[2]}
-[1:34:01 PM] [LOG] [VERA][signaling] websocket-received {"type":"state","bytes":107,"slot":0}
-[1:34:01 PM] [LOG] [VERA][signaling] message-processing {"type":"state","slot":0}
-[1:34:01 PM] [LOG] [VERA][adapter] state-accepted {"role":"host","senderSlot":2,"payloadSlot":2,"mappedSlot":2,"sequence":2577,"position":[-48.855712890625,-4.265200138092041,-4.776247978210449],"remoteExists":true,"rosterSlots":[2]}
-[1:34:01 PM] [LOG] [VERA][adapter] packet-buffered-for-remote {"slot":2,"sequence":2577,"buffered":12,"remoteMapped":true}
-[1:34:02 PM] [LOG] [VERA][multiplayer] match-update-sent {"role":"host","phase":"playing","roundActive":true}
-[1:34:02 PM] [LOG] [VERA][adapter] player-to-bot-position-applied {"slot":2,"botName":"Player","position":[-49.04057392005771,-4.265200138092041,-4.671891920636632],"previous":{"x":-49.0000740134768,"y":-4.265200138092041,"z":-4.695006422784605},"distance":0.04663177717620511,"weapon":"galil","incomingAlive":true,"incomingHealth":25,"aliveBefore":true,"deathAnimT":0,"rootVisible":true}
-[1:34:02 PM] [LOG] [VERA][signaling] state-packet-decoded {"fromSlot":0,"bytes":52,"encodedBytes":72}
-[1:34:02 PM] [LOG] [VERA][multiplayer] transport-state-received {"role":"host","localSlot":0,"fromSlot":0,"bytes":52}
-[1:34:02 PM] [LOG] [VERA][adapter] packet-processing-decoded {"active":true,"role":"host","localSlot":0,"packetBytes":52,"decodedSlot":2,"sequence":2913}
-[1:34:02 PM] [LOG] [VERA][multiplayer] transport-control-received {"role":"host","localSlot":0,"fromSlot":0,"type":"match-state"}
-[1:34:02 PM] [LOG] [VERA][multiplayer] control-dispatched {"type":"match-state","role":"host","localSlot":0,"fromSlot":0,"matchStarted":true}
-[1:34:02 PM] [LOG] [VERA][multiplayer] fire-dispatched {"senderSlot":2,"payloadSlot":2,"routedSlot":2,"eventId":"2:174","weapon":"galil"}
-[1:34:02 PM] [LOG] [VERA][adapter] shot-simulate {"remoteSlot":2,"weapon":"galil","shooterPosition":[-48.709593547394164,-4.265200138092041,-4.861254888422401],"localPlayerPosition":[-59.35187261793844,-4.26536269360986,-25.742036840876338],"localHealth":100}
-[1:34:02 PM] [LOG] [VERA][adapter] shot-firebullet-returned {"remoteSlot":2,"localHealthAfter":100}
-[1:34:03 PM] [LOG] [VERA][adapter] state-self-echo {"senderSlot":0,"localSlot":0}
-[1:34:03 PM] [LOG] [VERA][multiplayer] local-state-packet-sent {"role":"host","slot":0,"tick":2940,"sequence":2940,"bytes":52,"position":[-59.57968195581701,-4.26536269360986,-23.609461349472],"alive":true,"health":100}
-[1:34:03 PM] [LOG] [VERA][signaling] websocket-sent {"action":"state","bytes":100,"readyState":1}
-[1:34:04 PM] [LOG] [VERA][multiplayer] host-remote-state-relay-sent {"role":"host","bytes":52}
-[1:34:04 PM] [LOG] [VERA][multiplayer] host-relayed-remote-states {"count":1,"remoteSlots":[2]}
-[1:34:04 PM] [LOG] [VERA][signaling] websocket-received {"type":"state","bytes":107,"slot":0}
-[1:34:04 PM] [LOG] [VERA][signaling] message-processing {"type":"state","slot":0}
-[1:34:04 PM] [LOG] [VERA][adapter] state-accepted {"role":"host","senderSlot":2,"payloadSlot":2,"mappedSlot":2,"sequence":2622,"position":[-48.52354431152344,-4.265200138092041,-4.967904090881348],"remoteExists":true,"rosterSlots":[2]}
-[1:34:04 PM] [LOG] [VERA][adapter] packet-buffered-for-remote {"slot":2,"sequence":2622,"buffered":12,"remoteMapped":true}
-[1:34:05 PM] [LOG] [VERA][multiplayer] match-update-sent {"role":"host","phase":"playing","roundActive":true}
-[1:34:05 PM] [LOG] [VERA][adapter] player-to-bot-position-applied {"slot":2,"botName":"Player","position":[-49.30359979323136,-4.265200138092041,-4.521079887580022],"previous":{"x":-49.32542262254882,"y":-4.265200138092041,"z":-4.50857945724229},"distance":0.025149485840616582,"weapon":"galil","incomingAlive":true,"incomingHealth":25,"aliveBefore":true,"deathAnimT":0,"rootVisible":true}
-[1:34:05 PM] [LOG] [VERA][signaling] state-packet-decoded {"fromSlot":0,"bytes":52,"encodedBytes":72}
-[1:34:05 PM] [LOG] [VERA][multiplayer] transport-state-received {"role":"host","localSlot":0,"fromSlot":0,"bytes":52}
-[1:34:05 PM] [LOG] [VERA][adapter] packet-processing-decoded {"active":true,"role":"host","localSlot":0,"packetBytes":52,"decodedSlot":2,"sequence":2958}
-[1:34:05 PM] [LOG] [VERA][multiplayer] transport-control-received {"role":"host","localSlot":0,"fromSlot":0,"type":"match-state"}
-[1:34:05 PM] [LOG] [VERA][multiplayer] control-dispatched {"type":"match-state","role":"host","localSlot":0,"fromSlot":0,"matchStarted":true}
-[1:34:06 PM] [LOG] [VERA][multiplayer] fire-dispatched {"senderSlot":2,"payloadSlot":2,"routedSlot":2,"eventId":"2:185","weapon":"galil"}
-[1:34:06 PM] [LOG] [VERA][adapter] shot-simulate {"remoteSlot":2,"weapon":"galil","shooterPosition":[-48.660308960396655,-4.265200138092041,-4.889563370914781],"localPlayerPosition":[-57.79829679016835,-4.265199993133545,-26.568822041848467],"localHealth":100}
-[1:34:06 PM] [LOG] [VERA][adapter] shot-firebullet-returned {"remoteSlot":2,"localHealthAfter":100}
-[1:34:06 PM] [LOG] [VERA][adapter] state-self-echo {"senderSlot":0,"localSlot":0}
-[1:34:06 PM] [LOG] [VERA][multiplayer] local-state-packet-sent {"role":"host","slot":0,"tick":2983,"sequence":2983,"bytes":52,"position":[-59.43350652015425,-4.265199993133545,-25.740975320225306],"alive":true,"health":100}
-[1:34:06 PM] [LOG] [VERA][signaling] websocket-sent {"action":"control","bytes":134,"readyState":1}
-[1:34:07 PM] [LOG] [VERA][multiplayer] host-remote-state-relay-sent {"role":"host","bytes":52}
-[1:34:07 PM] [LOG] [VERA][multiplayer] host-relayed-remote-states {"count":1,"remoteSlots":[2]}
-[1:34:07 PM] [LOG] [VERA][signaling] websocket-received {"type":"state","bytes":107,"slot":2}
-[1:34:07 PM] [LOG] [VERA][signaling] message-processing {"type":"state","slot":2}
-[1:34:07 PM] [LOG] [VERA][adapter] state-accepted {"role":"host","senderSlot":2,"payloadSlot":2,"mappedSlot":2,"sequence":2670,"position":[-48.5340690612793,-4.265200138092041,-4.961874485015869],"remoteExists":true,"rosterSlots":[2]}
-[1:34:07 PM] [LOG] [VERA][adapter] packet-buffered-for-remote {"slot":2,"sequence":2670,"buffered":12,"remoteMapped":true}
-[1:34:08 PM] [LOG] [VERA][multiplayer] match-update-sent {"role":"host","phase":"playing","roundActive":true}
-[1:34:08 PM] [LOG] [VERA][adapter] player-to-bot-position-applied {"slot":2,"botName":"Player","position":[-49.560255234800806,-4.265200138092041,-4.374089211550886],"previous":{"x":-49.386672976576584,"y":-4.265200138092041,"z":-4.473494446523266},"distance":0.20003050044964304,"weapon":"galil","incomingAlive":true,"incomingHealth":25,"aliveBefore":true,"deathAnimT":0,"rootVisible":true}
-[1:34:08 PM] [LOG] [VERA][signaling] state-packet-decoded {"fromSlot":0,"bytes":52,"encodedBytes":72}
-[1:34:08 PM] [LOG] [VERA][multiplayer] transport-state-received {"role":"host","localSlot":0,"fromSlot":0,"bytes":52}
-[1:34:08 PM] [LOG] [VERA][adapter] packet-processing-decoded {"active":true,"role":"host","localSlot":0,"packetBytes":52,"decodedSlot":0,"sequence":3000}
-[1:34:08 PM] [LOG] [VERA][multiplayer] transport-control-received {"role":"host","localSlot":0,"fromSlot":0,"type":"match-state"}
-[1:34:08 PM] [LOG] [VERA][multiplayer] control-dispatched {"type":"match-state","role":"host","localSlot":0,"fromSlot":0,"matchStarted":true}
-[1:34:09 PM] [LOG] [VERA][multiplayer] local-state-packet-sent {"role":"host","slot":0,"tick":3019,"sequence":3019,"bytes":52,"position":[-59.57543392866244,-4.265199993133545,-23.886262667864873],"alive":true,"health":34}
-[1:34:09 PM] [LOG] [VERA][adapter] state-self-echo {"senderSlot":0,"localSlot":0}
-[1:34:09 PM] [LOG] [VERA][signaling] websocket-sent {"action":"state","bytes":100,"readyState":1}
-[1:34:10 PM] [LOG] [VERA][multiplayer] host-remote-state-relay-sent {"role":"host","bytes":52}
-[1:34:10 PM] [LOG] [VERA][multiplayer] host-relayed-remote-states {"count":1,"remoteSlots":[2]}
-[1:34:10 PM] [LOG] [VERA][signaling] websocket-received {"type":"control","bytes":140,"slot":0}
-[1:34:10 PM] [LOG] [VERA][signaling] message-processing {"type":"control","slot":0,"dataType":"match-state"}
-[1:34:10 PM] [LOG] [VERA][adapter] state-accepted {"role":"host","senderSlot":2,"payloadSlot":2,"mappedSlot":2,"sequence":2716,"position":[-52.1414909362793,-4.265200138092041,-2.8979132175445557],"remoteExists":true,"rosterSlots":[2]}
-[1:34:10 PM] [LOG] [VERA][adapter] packet-buffered-for-remote {"slot":2,"sequence":2716,"buffered":12,"remoteMapped":true}
-[1:34:11 PM] [LOG] [VERA][adapter] player-to-bot-position-applied {"slot":2,"botName":"Player","position":[-51.317951863224906,-4.265200138092041,-3.3786670320504117],"previous":{"x":-51.36983763328666,"y":-4.265200138092041,"z":-3.3475095174332563},"distance":0.06052209391634776,"weapon":"galil","incomingAlive":true,"incomingHealth":25,"aliveBefore":true,"deathAnimT":0,"rootVisible":true}
-[1:34:11 PM] [LOG] [VERA][multiplayer] fire-control-sent {"role":"host","slot":0,"eventId":"0:151","weapon":"p90"}
-[1:34:11 PM] [LOG] [VERA][signaling] state-packet-decoded {"fromSlot":0,"bytes":52,"encodedBytes":72}
-[1:34:11 PM] [LOG] [VERA][multiplayer] transport-state-received {"role":"host","localSlot":0,"fromSlot":0,"bytes":52}
-[1:34:11 PM] [LOG] [VERA][adapter] packet-processing-decoded {"active":true,"role":"host","localSlot":0,"packetBytes":52,"decodedSlot":2,"sequence":3032}
-[1:34:11 PM] [LOG] [VERA][multiplayer] match-update-sent {"role":"host","phase":"playing","roundActive":true}
-[1:34:11 PM] [LOG] [VERA][multiplayer] fire-duplicate {"senderSlot":0,"eventId":"0:151"}
-[1:34:11 PM] [LOG] [VERA][multiplayer] transport-control-received {"role":"host","localSlot":0,"fromSlot":0,"type":"match-state"}
-[1:34:11 PM] [LOG] [VERA][multiplayer] control-dispatched {"type":"match-state","role":"host","localSlot":0,"fromSlot":0,"matchStarted":true}
-[1:34:12 PM] [LOG] [VERA][multiplayer] fire-dispatched {"senderSlot":2,"payloadSlot":2,"routedSlot":2,"eventId":"2:194","weapon":"galil"}
-[1:34:12 PM] [LOG] [VERA][adapter] shot-simulate {"remoteSlot":2,"weapon":"galil","shooterPosition":[-47.515461333252205,-4.265200138092041,-6.027364850046782],"localPlayerPosition":[-59.41049894312661,-4.478243676717108,-17.798083611631057],"localHealth":34}
-[1:34:12 PM] [LOG] [VERA][adapter] shot-firebullet-returned {"remoteSlot":2,"localHealthAfter":34}
-[1:34:12 PM] [LOG] [VERA][adapter] state-self-echo {"senderSlot":0,"localSlot":0}
-[1:34:12 PM] [LOG] [VERA][multiplayer] local-state-packet-sent {"role":"host","slot":0,"tick":3055,"sequence":3055,"bytes":52,"position":[-58.273887881509246,-4.514293694443676,-16.335986633455335],"alive":true,"health":34}
-[1:34:12 PM] [LOG] [VERA][signaling] websocket-sent {"action":"control","bytes":258,"readyState":1}
-[1:34:13 PM] [LOG] [VERA][multiplayer] host-remote-state-relay-sent {"role":"host","bytes":52}
-[1:34:13 PM] [LOG] [VERA][multiplayer] host-relayed-remote-states {"count":1,"remoteSlots":[2]}
-[1:34:13 PM] [LOG] [VERA][adapter] apply-distance-rejected {"slot":2,"distance":19.519016939283933,"previous":{"x":-47.43502328750443,"y":-4.265200138092041,"z":-6.07775927605144},"incoming":[-33.04554139772537,-4.224679413048466,7.110614061499161],"pendingJump":true}
-[1:34:13 PM] [LOG] [VERA][signaling] websocket-received {"type":"state","bytes":107,"slot":0}
-[1:34:13 PM] [LOG] [VERA][signaling] message-processing {"type":"state","slot":0}
-[1:34:13 PM] [LOG] [VERA][adapter] apply-distance-jump-confirmed {"slot":2,"distance":60.8490534665999,"previous":{"x":-47.455540055071744,"y":-4.265200138092041,"z":-6.051455083477354},"incoming":[-2.626612901687622,-4.091824054718018,35.09395217895508],"confirmingSequence":2751}
-[1:34:13 PM] [LOG] [VERA][adapter] state-accepted {"role":"host","senderSlot":2,"payloadSlot":2,"mappedSlot":2,"sequence":2752,"position":[-2.626612901687622,-4.091824054718018,35.09395217895508],"remoteExists":true,"rosterSlots":[2]}
-[1:34:13 PM] [LOG] [VERA][adapter] packet-buffered-for-remote {"slot":2,"sequence":2752,"buffered":12,"remoteMapped":true}
-[1:34:14 PM] [LOG] [VERA][adapter] player-to-bot-position-applied {"slot":2,"botName":"Player","position":[-2.626612901687622,-4.091824054718018,35.09395217895508],"previous":{"x":-2.626612901687622,"y":-4.091824054718018,"z":35.09395217895508},"distance":0,"weapon":"galil","incomingAlive":false,"incomingHealth":0,"aliveBefore":false,"deathAnimT":1.0260065883636127,"rootVisible":true}
-[1:34:14 PM] [LOG] [VERA][signaling] state-packet-decoded {"fromSlot":0,"bytes":52,"encodedBytes":72}
-[1:34:14 PM] [LOG] [VERA][multiplayer] transport-state-received {"role":"host","localSlot":0,"fromSlot":0,"bytes":52}
-[1:34:14 PM] [LOG] [VERA][adapter] packet-processing-decoded {"active":true,"role":"host","localSlot":0,"packetBytes":52,"decodedSlot":2,"sequence":3067}
-[1:34:14 PM] [LOG] [VERA][multiplayer] match-update-sent {"role":"host","phase":"playing","roundActive":true}
-[1:34:14 PM] [LOG] [VERA][multiplayer] transport-control-received {"role":"host","localSlot":0,"fromSlot":0,"type":"match-state"}
-[1:34:14 PM] [LOG] [VERA][multiplayer] control-dispatched {"type":"match-state","role":"host","localSlot":0,"fromSlot":0,"matchStarted":true}
-[1:34:15 PM] [LOG] [VERA][adapter] state-self-echo {"senderSlot":0,"localSlot":0}
-[1:34:15 PM] [LOG] [VERA][multiplayer] local-state-packet-sent {"role":"host","slot":0,"tick":3092,"sequence":3092,"bytes":52,"position":[-53.854795680752424,-3.1299722926910705,-19.15578212543235],"alive":true,"health":12}
-[1:34:15 PM] [LOG] [VERA][signaling] websocket-sent {"action":"state","bytes":100,"readyState":1}
-[1:34:16 PM] [LOG] [VERA][multiplayer] host-remote-state-relay-sent {"role":"host","bytes":52}
-[1:34:16 PM] [LOG] [VERA][multiplayer] host-relayed-remote-states {"count":1,"remoteSlots":[2]}
-[1:34:16 PM] [LOG] [VERA][signaling] websocket-received {"type":"state","bytes":107,"slot":0}
-[1:34:16 PM] [LOG] [VERA][signaling] message-processing {"type":"state","slot":0}
-[1:34:16 PM] [LOG] [VERA][adapter] state-accepted {"role":"host","senderSlot":2,"payloadSlot":2,"mappedSlot":2,"sequence":2795,"position":[0,-4.265200138092041,35],"remoteExists":true,"rosterSlots":[2]}
-[1:34:16 PM] [LOG] [VERA][adapter] packet-buffered-for-remote {"slot":2,"sequence":2795,"buffered":12,"remoteMapped":true}
-[1:34:17 PM] [LOG] [VERA][adapter] remote-spawn-awaiting-state {"slot":2,"position":[-2.7986089907936,-4.118379771854434,27.547391650229436],"lastSequence":2796}
-[1:34:17 PM] [WARN] THREE.WebGLRenderer: KHR_parallel_shader_compile extension not supported.
-[1:34:17 PM] [LOG] [VERA][adapter] player-to-bot-position-applied {"slot":2,"botName":"Player","position":[0,-4.265200138092041,35],"previous":{"x":0,"y":-4.265200138092041,"z":35},"distance":0,"weapon":"galil","incomingAlive":false,"incomingHealth":0,"aliveBefore":true,"deathAnimT":0,"rootVisible":true}
-[1:34:17 PM] [LOG] [VERA][signaling] state-packet-decoded {"fromSlot":0,"bytes":52,"encodedBytes":72}
-[1:34:17 PM] [LOG] [VERA][multiplayer] transport-state-received {"role":"host","localSlot":0,"fromSlot":0,"bytes":52}
-[1:34:17 PM] [LOG] [VERA][adapter] packet-processing-decoded {"active":true,"role":"host","localSlot":0,"packetBytes":52,"decodedSlot":2,"sequence":3110}
-[1:34:17 PM] [LOG] [VERA][multiplayer] match-update-sent {"role":"host","phase":"playing","roundActive":true}
-[1:34:17 PM] [LOG] [VERA][multiplayer] transport-control-received {"role":"host","localSlot":0,"fromSlot":0,"type":"match-state"}
-[1:34:17 PM] [LOG] [VERA][multiplayer] control-dispatched {"type":"match-state","role":"host","localSlot":0,"fromSlot":0,"matchStarted":true}
-[1:34:18 PM] [LOG] [VERA][adapter] state-self-echo {"senderSlot":0,"localSlot":0}
-[1:34:18 PM] [LOG] [VERA][multiplayer] local-state-packet-sent {"role":"host","slot":0,"tick":3138,"sequence":3138,"bytes":52,"position":[-45.14771710038787,-3.268840798507635,-5.456830387601201],"alive":true,"health":12}
-[1:34:18 PM] [LOG] [VERA][signaling] websocket-sent {"action":"state","bytes":100,"readyState":1}
-[1:34:19 PM] [LOG] [VERA][multiplayer] host-remote-state-relay-sent {"role":"host","bytes":52}
-[1:34:19 PM] [LOG] [VERA][multiplayer] host-relayed-remote-states {"count":1,"remoteSlots":[2]}
-[1:34:19 PM] [LOG] [VERA][signaling] websocket-received {"type":"state","bytes":107,"slot":2}
-[1:34:19 PM] [LOG] [VERA][signaling] message-processing {"type":"state","slot":2}
-[1:34:19 PM] [LOG] [VERA][adapter] state-accepted {"role":"host","senderSlot":2,"payloadSlot":2,"mappedSlot":2,"sequence":2835,"position":[0,-4.170577049255371,30],"remoteExists":true,"rosterSlots":[2]}
-[1:34:19 PM] [LOG] [VERA][adapter] packet-buffered-for-remote {"slot":2,"sequence":2835,"buffered":12,"remoteMapped":true}
-[1:34:20 PM] [LOG] [VERA][adapter] player-to-bot-position-applied {"slot":2,"botName":"Player","position":[-0.17768197279933723,-4.173146485342377,29.79685515957056],"previous":{"x":-0.12176852453282341,"y":-4.172337825288667,"z":29.86078158567248},"distance":0.08493265321593982,"weapon":"galil","incomingAlive":true,"incomingHealth":100,"aliveBefore":true,"deathAnimT":0,"rootVisible":true}
-[1:34:20 PM] [LOG] [VERA][signaling] state-packet-decoded {"fromSlot":0,"bytes":52,"encodedBytes":72}
-[1:34:20 PM] [LOG] [VERA][multiplayer] transport-state-received {"role":"host","localSlot":0,"fromSlot":0,"bytes":52}
-[1:34:20 PM] [LOG] [VERA][adapter] packet-processing-decoded {"active":true,"role":"host","localSlot":0,"packetBytes":52,"decodedSlot":2,"sequence":3158}
-[1:34:20 PM] [LOG] [VERA][multiplayer] match-update-sent {"role":"host","phase":"playing","roundActive":true}
-[1:34:21 PM] [LOG] [VERA][multiplayer] transport-control-received {"role":"host","localSlot":0,"fromSlot":0,"type":"match-state"}
-[1:34:21 PM] [LOG] [VERA][multiplayer] control-dispatched {"type":"match-state","role":"host","localSlot":0,"fromSlot":0,"matchStarted":true}
-[1:34:21 PM] [LOG] [VERA][adapter] state-self-echo {"senderSlot":0,"localSlot":0}
-[1:34:21 PM] [LOG] [VERA][multiplayer] local-state-packet-sent {"role":"host","slot":0,"tick":3190,"sequence":3190,"bytes":52,"position":[-40.9163124656955,-5.249277897754665,9.89295600150298],"alive":true,"health":12}
-[1:34:21 PM] [LOG] [VERA][signaling] websocket-sent {"action":"state","bytes":100,"readyState":1}
-[1:34:22 PM] [LOG] [VERA][multiplayer] host-remote-state-relay-sent {"role":"host","bytes":52}
-[1:34:22 PM] [LOG] [VERA][multiplayer] host-relayed-remote-states {"count":1,"remoteSlots":[2]}
-[1:34:22 PM] [LOG] [VERA][signaling] websocket-received {"type":"state","bytes":107,"slot":2}
-[1:34:22 PM] [LOG] [VERA][signaling] message-processing {"type":"state","slot":2}
-[1:34:22 PM] [LOG] [VERA][adapter] state-accepted {"role":"host","senderSlot":2,"payloadSlot":2,"mappedSlot":2,"sequence":2882,"position":[-13.43887996673584,-4.815070629119873,29.924617767333984],"remoteExists":true,"rosterSlots":[2]}
-[1:34:22 PM] [LOG] [VERA][adapter] packet-buffered-for-remote {"slot":2,"sequence":2882,"buffered":12,"remoteMapped":true}
-[1:34:23 PM] [LOG] [VERA][adapter] player-to-bot-position-applied {"slot":2,"botName":"Player","position":[-14.318090249299626,-5.0112108705421035,29.88016252637457],"previous":{"x":-14.327769853108766,"y":-5.0133406557359335,"z":29.87928376337224},"distance":0.009950022074751139,"weapon":"galil","incomingAlive":true,"incomingHealth":100,"aliveBefore":true,"deathAnimT":0,"rootVisible":true}
-[1:34:23 PM] [LOG] [VERA][signaling] state-packet-decoded {"fromSlot":2,"bytes":52,"encodedBytes":72}
-[1:34:23 PM] [LOG] [VERA][multiplayer] transport-state-received {"role":"host","localSlot":0,"fromSlot":2,"bytes":52}
-[1:34:23 PM] [LOG] [VERA][adapter] packet-processing-decoded {"active":true,"role":"host","localSlot":0,"packetBytes":52,"decodedSlot":2,"sequence":2887}
-[1:34:24 PM] [LOG] [VERA][multiplayer] match-update-sent {"role":"host","phase":"playing","roundActive":true}
-[1:34:24 PM] [LOG] [VERA][multiplayer] transport-control-received {"role":"host","localSlot":0,"fromSlot":0,"type":"match-state"}
-[1:34:24 PM] [LOG] [VERA][multiplayer] control-dispatched {"type":"match-state","role":"host","localSlot":0,"fromSlot":0,"matchStarted":true}
-[1:34:24 PM] [LOG] [VERA][adapter] state-self-echo {"senderSlot":0,"localSlot":0}
-[1:34:24 PM] [LOG] [VERA][multiplayer] local-state-packet-sent {"role":"host","slot":0,"tick":3239,"sequence":3239,"bytes":52,"position":[-29.772952396515944,-6.604645474130436,19.3703837554834],"alive":true,"health":12}
-[1:34:24 PM] [LOG] [VERA][signaling] websocket-sent {"action":"state","bytes":100,"readyState":1}
-[1:34:25 PM] [LOG] [VERA][multiplayer] host-remote-state-relay-sent {"role":"host","bytes":52}
-[1:34:25 PM] [LOG] [VERA][multiplayer] host-relayed-remote-states {"count":1,"remoteSlots":[2]}
-[1:34:25 PM] [LOG] [VERA][signaling] websocket-received {"type":"state","bytes":107,"slot":2}
-[1:34:25 PM] [LOG] [VERA][signaling] message-processing {"type":"state","slot":2}
-[1:34:25 PM] [LOG] [VERA][multiplayer] fire-dispatched {"senderSlot":2,"payloadSlot":2,"routedSlot":2,"eventId":"2:202","weapon":"galil"}
-[1:34:25 PM] [LOG] [VERA][adapter] shot-simulate {"remoteSlot":2,"weapon":"galil","shooterPosition":[-27.422628518075662,-6.691817539834217,26.442351129744207],"localPlayerPosition":[-29.404710706795413,-6.660032975259594,22.218113163879572],"localHealth":12}
-[1:34:25 PM] [LOG] [VERA][adapter] shot-firebullet-returned {"remoteSlot":2,"localHealthAfter":12}
-[1:34:26 PM] [LOG] [VERA][adapter] state-accepted {"role":"host","senderSlot":2,"payloadSlot":2,"mappedSlot":2,"sequence":2914,"position":[-28.45034408569336,-6.690351486206055,26.227710723876953],"remoteExists":true,"rosterSlots":[2]}
-[1:34:26 PM] [LOG] [VERA][adapter] packet-buffered-for-remote {"slot":2,"sequence":2914,"buffered":12,"remoteMapped":true}
-[1:34:26 PM] [WARN] THREE.WebGLRenderer: KHR_parallel_shader_compile extension not supported.
-[1:34:26 PM] [LOG] [VERA][adapter] player-to-bot-position-applied {"slot":2,"botName":"Player","position":[-28.498617292742246,-6.690351486206055,26.23756784324176],"previous":{"x":-28.76593221396549,"y":-6.690351486206055,"z":26.28816914086914},"distance":0.27206204886048163,"weapon":"galil","incomingAlive":true,"incomingHealth":100,"aliveBefore":true,"deathAnimT":0,"rootVisible":true}
-[1:34:26 PM] [LOG] [VERA][signaling] state-packet-decoded {"fromSlot":2,"bytes":52,"encodedBytes":72}
-[1:34:26 PM] [LOG] [VERA][multiplayer] transport-state-received {"role":"host","localSlot":0,"fromSlot":2,"bytes":52}
-[1:34:26 PM] [LOG] [VERA][adapter] packet-processing-decoded {"active":true,"role":"host","localSlot":0,"packetBytes":52,"decodedSlot":2,"sequence":2918}
-[1:34:26 PM] [LOG] [VERA][signaling] websocket-closed
-[1:35:27 PM] [WARN] THREE.WebGLRenderer: KHR_parallel_shader_compile extension not supported.
-[1:35:28 PM] [LOG] map collision: %d hulls + %d mesh triangles (CS2 shapes) 1971 96355
-[1:35:29 PM] [LOG] [nav] oasis: bridged 3 ramps the graph could not cross, 5 nodes added
-[1:35:30 PM] [LOG] [nav] wall clearance: moved 130 nodes off walls, 3 still under 0.45 m
-[1:35:30 PM] [LOG] [nav] oasis: 15 of 676 nodes are off the main graph and will not be spawned on
+
+#include "wokwi-api.h"
+
+#include <stdint.h>
+#include <stdbool.h>
+#include <stdlib.h>
+#include <stdio.h>
+#include <math.h>
+
+/* max30102 register addresses */
+
+#define REG_INT_STATUS_1       0x00
+#define REG_INT_STATUS_2       0x01
+#define REG_INT_ENABLE_1       0x02
+#define REG_INT_ENABLE_2       0x03
+
+#define REG_FIFO_WR_PTR        0x04
+#define REG_OVF_COUNTER        0x05
+#define REG_FIFO_RD_PTR        0x06
+#define REG_FIFO_DATA          0x07
+
+#define REG_FIFO_CONFIG        0x08
+#define REG_MODE_CONFIG        0x09
+#define REG_SPO2_CONFIG        0x0A
+
+#define REG_LED1_PA            0x0C
+#define REG_LED2_PA            0x0D
+
+#define REG_MULTI_CONFIG_1     0x11
+#define REG_MULTI_CONFIG_2     0x12
+
+#define REG_TEMP_INTEGER       0x1F
+#define REG_TEMP_FRACTION      0x20
+#define REG_TEMP_CONFIG        0x21
+
+#define REG_REVISION_ID        0xFE
+#define REG_PART_ID            0xFF
+
+/* sensor settings */
+
+#define MAX30102_ADDRESS       0x57
+
+#define FIFO_SIZE              32
+#define FIFO_MASK              0x1F
+
+#define ADC_MAX                0x3FFFF
+
+#define TIMER_INTERVAL_US      100
+
+#define STATUS_A_FULL          0x80
+#define STATUS_PPG_READY       0x40
+#define STATUS_ALC_OVERFLOW    0x20
+
+#define MODE_HEART_RATE        0x02
+#define MODE_SPO2              0x03
+
+
+typedef struct {
+    uint32_t red;
+    uint32_t ir;
+} fifo_sample_t;
+
+
+typedef struct {
+    uint8_t registers[256];
+
+    uint8_t reg_addr;
+    bool expecting_register;
+
+    fifo_sample_t fifo[FIFO_SIZE];
+
+    uint8_t fifo_wr_ptr;
+    uint8_t fifo_rd_ptr;
+    uint8_t fifo_count;
+    uint8_t fifo_byte_index;
+
+    uint8_t overflow_counter;
+
+    uint32_t bpm_attr;
+
+    timer_t timer;
+
+    uint64_t last_update_ns;
+    uint64_t sample_accumulator_ns;
+
+    double heartbeat_phase;
+
+    bool initialized;
+} chip_state_t;
+
+
+/*
+   forward declarations
+
+   These must appear before functions that call them.
+*/
+
+static void fifo_push(
+    chip_state_t *chip,
+    uint32_t red,
+    uint32_t ir
+);
+
+static void reset_sensor(chip_state_t *chip);
+
+static void update_fifo_registers(chip_state_t *chip);
+
+
+/* ---------------------------------------------------------
+   fifo management
+   --------------------------------------------------------- */
+
+static void update_fifo_registers(chip_state_t *chip) {
+    chip->registers[REG_FIFO_WR_PTR] =
+        chip->fifo_wr_ptr & FIFO_MASK;
+
+    chip->registers[REG_FIFO_RD_PTR] =
+        chip->fifo_rd_ptr & FIFO_MASK;
+
+    chip->registers[REG_OVF_COUNTER] =
+        chip->overflow_counter & FIFO_MASK;
+}
+
+
+static void clear_fifo(chip_state_t *chip) {
+    chip->fifo_wr_ptr = 0;
+    chip->fifo_rd_ptr = 0;
+    chip->fifo_count = 0;
+    chip->fifo_byte_index = 0;
+    chip->overflow_counter = 0;
+
+    update_fifo_registers(chip);
+}
+
+
+static void update_fifo_status(chip_state_t *chip) {
+    uint8_t threshold =
+        chip->registers[REG_FIFO_CONFIG] & 0x0F;
+
+    uint8_t empty_slots =
+        FIFO_SIZE - chip->fifo_count;
+
+    if (empty_slots <= threshold) {
+        chip->registers[REG_INT_STATUS_1] |=
+            STATUS_A_FULL;
+    }
+}
+
+
+static void fifo_push(
+    chip_state_t *chip,
+    uint32_t red,
+    uint32_t ir
+) {
+    bool rollover_enabled =
+        (chip->registers[REG_FIFO_CONFIG] & 0x10) != 0;
+
+    if (chip->fifo_count >= FIFO_SIZE) {
+        chip->overflow_counter =
+            (chip->overflow_counter + 1) & FIFO_MASK;
+
+        chip->registers[REG_INT_STATUS_1] |=
+            STATUS_ALC_OVERFLOW;
+
+        if (!rollover_enabled) {
+            update_fifo_registers(chip);
+            return;
+        }
+
+        /*
+           With rollover enabled, discard the oldest
+           unread sample before inserting the new one.
+        */
+
+        chip->fifo_rd_ptr =
+            (chip->fifo_rd_ptr + 1) & FIFO_MASK;
+
+        chip->fifo_count--;
+    }
+
+    chip->fifo[chip->fifo_wr_ptr].red =
+        red & ADC_MAX;
+
+    chip->fifo[chip->fifo_wr_ptr].ir =
+        ir & ADC_MAX;
+
+    chip->fifo_wr_ptr =
+        (chip->fifo_wr_ptr + 1) & FIFO_MASK;
+
+    chip->fifo_count++;
+
+    chip->registers[REG_INT_STATUS_1] |=
+        STATUS_PPG_READY;
+
+    update_fifo_registers(chip);
+    update_fifo_status(chip);
+}
+
+
+/* ---------------------------------------------------------
+   sensor reset
+   --------------------------------------------------------- */
+
+static void reset_sensor(chip_state_t *chip) {
+    for (int i = 0; i < 256; i++) {
+        chip->registers[i] = 0;
+    }
+
+    /*
+       Real MAX30102 power-on register defaults.
+
+       MODE_CONFIG = 0x00
+       FIFO_CONFIG = 0x00
+       SPO2_CONFIG = 0x00
+
+       The sensor is not automatically measuring
+       after reset.
+    */
+
+    chip->registers[REG_MODE_CONFIG] = 0x00;
+    chip->registers[REG_FIFO_CONFIG] = 0x00;
+    chip->registers[REG_SPO2_CONFIG] = 0x00;
+
+    chip->registers[REG_REVISION_ID] = 0x03;
+    chip->registers[REG_PART_ID] = 0x15;
+
+    chip->registers[REG_TEMP_INTEGER] = 23;
+    chip->registers[REG_TEMP_FRACTION] = 0x00;
+
+    clear_fifo(chip);
+
+    chip->heartbeat_phase = 0.0;
+    chip->sample_accumulator_ns = 0;
+
+    chip->last_update_ns = get_sim_nanos();
+
+    chip->initialized = true;
+}
+
+
+/* ---------------------------------------------------------
+   sensor configuration
+   --------------------------------------------------------- */
+
+static uint16_t get_sample_rate(chip_state_t *chip) {
+    /*
+       SPO2_CONFIG bits 4:2
+
+       000 = 50 samples/s
+       001 = 100 samples/s
+       010 = 200 samples/s
+       011 = 400 samples/s
+       100 = 800 samples/s
+       101 = 1000 samples/s
+       110 = 1600 samples/s
+       111 = 3200 samples/s
+    */
+
+    static const uint16_t rates[8] = {
+        50,
+        100,
+        200,
+        400,
+        800,
+        1000,
+        1600,
+        3200
+    };
+
+    uint8_t config =
+        chip->registers[REG_SPO2_CONFIG];
+
+    uint8_t index =
+        (config >> 2) & 0x07;
+
+    return rates[index];
+}
+
+
+static uint8_t get_mode(chip_state_t *chip) {
+    return chip->registers[REG_MODE_CONFIG] & 0x07;
+}
+
+
+static uint8_t get_active_channels(chip_state_t *chip) {
+    uint8_t mode = get_mode(chip);
+
+    if (mode == MODE_HEART_RATE) {
+        return 1;
+    }
+
+    if (mode == MODE_SPO2) {
+        return 2;
+    }
+
+    /*
+       Multi-LED mode requires slot configuration.
+       It is intentionally not simulated here.
+    */
+
+    return 0;
+}
+
+
+static uint8_t get_fifo_sample_size(chip_state_t *chip) {
+    return get_active_channels(chip) * 3;
+}
+
+
+/* ---------------------------------------------------------
+   optical pulse waveform
+   --------------------------------------------------------- */
+
+static double gaussian(
+    double x,
+    double center,
+    double width
+) {
+    double distance = (x - center) / width;
+
+    return exp(-0.5 * distance * distance);
+}
+
+
+static double ppg_waveform(double phase) {
+    /*
+       One pulse per heartbeat.
+
+       The waveform contains:
+       - rapid systolic rise
+       - one dominant systolic peak
+       - falling pulse contour
+       - subtle dicrotic notch
+
+       There are no additional large peaks.
+    */
+
+    double wave = 0.0;
+
+    if (phase >= 0.08 && phase < 0.16) {
+        double rise =
+            (phase - 0.08) / 0.08;
+
+        wave = 6500.0 * rise * rise;
+    }
+
+    else if (phase >= 0.16 && phase < 0.72) {
+        wave = 6500.0 *
+            exp(-(phase - 0.16) / 0.075);
+    }
+
+    /*
+       Small notch on the falling edge.
+    */
+
+    wave -= 450.0 *
+        gaussian(phase, 0.34, 0.022);
+
+    if (wave < 0.0) {
+        wave = 0.0;
+    }
+
+    return wave;
+}
+
+
+/* ---------------------------------------------------------
+   optical adc model
+   --------------------------------------------------------- */
+
+static uint32_t make_adc_value(
+    double baseline,
+    double pulse,
+    double led_current
+) {
+    double value =
+        baseline + pulse * led_current;
+
+    if (value < 0.0) {
+        value = 0.0;
+    }
+
+    if (value > ADC_MAX) {
+        value = ADC_MAX;
+    }
+
+    return (uint32_t)value;
+}
+
+
+static void generate_sample(chip_state_t *chip) {
+    double bpm =
+        attr_read_float(chip->bpm_attr);
+
+    if (bpm < 1.0) {
+        bpm = 75.0;
+    }
+
+    if (bpm > 240.0) {
+        bpm = 240.0;
+    }
+
+    double wave =
+        ppg_waveform(chip->heartbeat_phase);
+
+    /*
+       LED1 is RED.
+       LED2 is IR.
+
+       In heart-rate mode the physical MAX30102
+       uses the RED LED channel.
+
+       In SpO2 mode it uses both RED and IR.
+    */
+
+    double red_current =
+        chip->registers[REG_LED1_PA] / 0x24;
+
+    double ir_current =
+        chip->registers[REG_LED2_PA] / 0x24;
+
+    if (red_current > 4.0) {
+        red_current = 4.0;
+    }
+
+    if (ir_current > 4.0) {
+        ir_current = 4.0;
+    }
+
+    /*
+       The baselines represent the DC component
+       of the optical signal.
+
+       Pulse amplitude is controlled by LED current.
+    */
+
+    uint32_t red = make_adc_value(
+        42000.0,
+        wave * 0.72,
+        red_current
+    );
+
+    uint32_t ir = make_adc_value(
+        50000.0,
+        wave,
+        ir_current
+    );
+
+    fifo_push(chip, red, ir);
+}
+
+
+/* ---------------------------------------------------------
+   fifo data reading
+   --------------------------------------------------------- */
+
+static uint8_t fifo_read_byte(chip_state_t *chip) {
+    if (chip->fifo_count == 0) {
+        return 0;
+    }
+
+    uint8_t sample_size =
+        get_fifo_sample_size(chip);
+
+    if (sample_size == 0) {
+        return 0;
+    }
+
+    fifo_sample_t *sample =
+        &chip->fifo[chip->fifo_rd_ptr];
+
+    uint32_t value;
+
+    if (sample_size == 3) {
+        /*
+           Heart-rate mode:
+           RED channel only.
+        */
+
+        value = sample->red;
+    }
+
+    else {
+        /*
+           SpO2 mode:
+           RED bytes followed by IR bytes.
+        */
+
+        if (chip->fifo_byte_index < 3) {
+            value = sample->red;
+        } else {
+            value = sample->ir;
+        }
+    }
+
+    uint8_t byte_position =
+        chip->fifo_byte_index % 3;
+
+    uint8_t result;
+
+    if (byte_position == 0) {
+        result = (value >> 16) & 0x03;
+    }
+
+    else if (byte_position == 1) {
+        result = (value >> 8) & 0xFF;
+    }
+
+    else {
+        result = value & 0xFF;
+    }
+
+    chip->fifo_byte_index++;
+
+    /*
+       The read pointer advances only after the
+       complete sample has been read.
+
+       HR mode: 3 bytes.
+       SpO2 mode: 6 bytes.
+    */
+
+    if (chip->fifo_byte_index >= sample_size) {
+        chip->fifo_byte_index = 0;
+
+        chip->fifo_rd_ptr =
+            (chip->fifo_rd_ptr + 1) & FIFO_MASK;
+
+        if (chip->fifo_count > 0) {
+            chip->fifo_count--;
+        }
+
+        update_fifo_registers(chip);
+    }
+
+    return result;
+}
+
+
+/* ---------------------------------------------------------
+   independent sampling timer
+   --------------------------------------------------------- */
+
+static void chip_timer_event(void *user_data) {
+    chip_state_t *chip =
+        (chip_state_t *)user_data;
+
+    if (chip == NULL) {
+        return;
+    }
+
+    uint64_t now = get_sim_nanos();
+
+    if (!chip->initialized) {
+        chip->last_update_ns = now;
+        chip->initialized = true;
+        return;
+    }
+
+    uint64_t elapsed_ns =
+        now - chip->last_update_ns;
+
+    chip->last_update_ns = now;
+
+    double bpm =
+        attr_read_float(chip->bpm_attr);
+
+    if (bpm < 1.0) {
+        bpm = 75.0;
+    }
+
+    if (bpm > 240.0) {
+        bpm = 240.0;
+    }
+
+    /*
+       Advance heartbeat phase using simulator time,
+       not the frequency of I2C reads.
+    */
+
+    double elapsed_seconds =
+        (double)elapsed_ns / 1000000000.0;
+
+    chip->heartbeat_phase +=
+        (bpm / 60.0) * elapsed_seconds;
+
+    while (chip->heartbeat_phase >= 1.0) {
+        chip->heartbeat_phase -= 1.0;
+    }
+
+    /*
+       Do not generate samples while the sensor
+       is in shutdown or an unsupported mode.
+    */
+
+    if (get_active_channels(chip) == 0) {
+        chip->sample_accumulator_ns = 0;
+        return;
+    }
+
+    uint16_t sample_rate =
+        get_sample_rate(chip);
+
+    uint64_t sample_period_ns =
+        1000000000ULL / sample_rate;
+
+    chip->sample_accumulator_ns += elapsed_ns;
+
+    while (
+        chip->sample_accumulator_ns >=
+        sample_period_ns
+    ) {
+        chip->sample_accumulator_ns -=
+            sample_period_ns;
+
+        generate_sample(chip);
+    }
+}
+
+
+/* ---------------------------------------------------------
+   register reads
+   --------------------------------------------------------- */
+
+static uint8_t read_register(chip_state_t *chip) {
+    uint8_t address = chip->reg_addr;
+
+    /*
+       FIFO_DATA is a special register.
+       Its I2C register address does not increment.
+    */
+
+    if (address == REG_FIFO_DATA) {
+        return fifo_read_byte(chip);
+    }
+
+    uint8_t result =
+        chip->registers[address];
+
+    /*
+       Interrupt status registers clear on read.
+    */
+
+    if (
+        address == REG_INT_STATUS_1 ||
+        address == REG_INT_STATUS_2
+    ) {
+        chip->registers[address] = 0;
+    }
+
+    /*
+       Do not wrap the part ID register to 0x00.
+    */
+
+    if (address != REG_PART_ID) {
+        chip->reg_addr++;
+    }
+
+    return result;
+}
+
+
+/* ---------------------------------------------------------
+   register writes
+   --------------------------------------------------------- */
+
+static void write_register(
+    chip_state_t *chip,
+    uint8_t address,
+    uint8_t value
+) {
+    /*
+       Read-only registers.
+    */
+
+    if (
+        address == REG_PART_ID ||
+        address == REG_REVISION_ID ||
+        address == REG_INT_STATUS_1 ||
+        address == REG_INT_STATUS_2 ||
+        address == REG_FIFO_DATA
+    ) {
+        return;
+    }
+
+    /*
+       Mode configuration.
+
+       Bit 6 is software reset.
+       Bit 7 is shutdown.
+    */
+
+    if (address == REG_MODE_CONFIG) {
+        if (value & 0x40) {
+            reset_sensor(chip);
+            return;
+        }
+
+        chip->registers[REG_MODE_CONFIG] =
+            value & 0x87;
+
+        chip->sample_accumulator_ns = 0;
+        chip->last_update_ns = get_sim_nanos();
+
+        return;
+    }
+
+    /*
+       FIFO write pointer.
+
+       This is mainly used when clearing the FIFO.
+    */
+
+    if (address == REG_FIFO_WR_PTR) {
+        chip->fifo_wr_ptr =
+            value & FIFO_MASK;
+
+        chip->fifo_count =
+            (chip->fifo_wr_ptr -
+             chip->fifo_rd_ptr) & FIFO_MASK;
+
+        chip->fifo_byte_index = 0;
+
+        update_fifo_registers(chip);
+        return;
+    }
+
+    /*
+       FIFO overflow counter.
+    */
+
+    if (address == REG_OVF_COUNTER) {
+        chip->overflow_counter =
+            value & FIFO_MASK;
+
+        update_fifo_registers(chip);
+        return;
+    }
+
+    /*
+       FIFO read pointer.
+    */
+
+    if (address == REG_FIFO_RD_PTR) {
+        chip->fifo_rd_ptr =
+            value & FIFO_MASK;
+
+        chip->fifo_count =
+            (chip->fifo_wr_ptr -
+             chip->fifo_rd_ptr) & FIFO_MASK;
+
+        chip->fifo_byte_index = 0;
+
+        update_fifo_registers(chip);
+        return;
+    }
+
+    chip->registers[address] = value;
+}
+
+
+/* ---------------------------------------------------------
+   i2c callbacks
+   --------------------------------------------------------- */
+
+static bool on_i2c_connect(
+    void *user_data,
+    uint32_t address,
+    bool read
+) {
+    chip_state_t *chip =
+        (chip_state_t *)user_data;
+
+    if (chip == NULL) {
+        return false;
+    }
+
+    /*
+       A write transaction begins by selecting
+       a register address.
+
+       A repeated-start read must retain the
+       selected register address.
+    */
+
+    if (!read) {
+        chip->expecting_register = true;
+    }
+
+    return address == MAX30102_ADDRESS;
+}
+
+
+static uint8_t on_i2c_read(void *user_data) {
+    chip_state_t *chip =
+        (chip_state_t *)user_data;
+
+    if (chip == NULL) {
+        return 0;
+    }
+
+    return read_register(chip);
+}
+
+
+static bool on_i2c_write(
+    void *user_data,
+    uint8_t data
+) {
+    chip_state_t *chip =
+        (chip_state_t *)user_data;
+
+    if (chip == NULL) {
+        return false;
+    }
+
+    /*
+       First byte selects the register.
+       Following bytes write register data.
+    */
+
+    if (chip->expecting_register) {
+        chip->reg_addr = data;
+        chip->expecting_register = false;
+
+        if (data == REG_FIFO_DATA) {
+            chip->fifo_byte_index = 0;
+        }
+
+        return true;
+    }
+
+    uint8_t address =
+        chip->reg_addr;
+
+    write_register(
+        chip,
+        address,
+        data
+    );
+
+    /*
+       Normal registers auto-increment.
+       FIFO_DATA does not.
+    */
+
+    if (
+        address != REG_FIFO_DATA &&
+        address != REG_PART_ID
+    ) {
+        chip->reg_addr++;
+    }
+
+    return true;
+}
+
+
+/* ---------------------------------------------------------
+   chip initialization
+   --------------------------------------------------------- */
+
+void chip_init(void) {
+    chip_state_t *chip =
+        calloc(1, sizeof(chip_state_t));
+
+    if (chip == NULL) {
+        printf("MAX30102: memory allocation failed\n");
+        return;
+    }
+
+    chip->bpm_attr =
+        attr_init_float("bpm", 75.0f);
+
+    reset_sensor(chip);
+
+    const i2c_config_t i2c_config = {
+        .address = MAX30102_ADDRESS,
+
+        .scl = pin_init("SCL", INPUT),
+        .sda = pin_init("SDA", INPUT),
+
+        .connect = on_i2c_connect,
+        .read = on_i2c_read,
+        .write = on_i2c_write,
+
+        .user_data = chip,
+    };
+
+    i2c_init(&i2c_config);
+
+    const timer_config_t timer_config = {
+        .callback = chip_timer_event,
+        .user_data = chip,
+    };
+
+    chip->timer =
+        timer_init(&timer_config);
+
+    /*
+       Sampling runs independently of I2C reads.
+       The programmed sensor sample rate determines
+       how frequently samples enter the FIFO.
+    */
+
+    timer_start(
+        chip->timer,
+        TIMER_INTERVAL_US,
+        true
+    );
+
+    printf("MAX30102 initialized\n");
+    printf("I2C address: 0x57\n");
+    printf("Part ID: 0x15\n");
+    printf("FIFO depth: 32 samples\n");
+    printf("Heart-rate mode uses RED channel\n");
+}

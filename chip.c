@@ -410,7 +410,7 @@ static void generate_sample(chip_state_t *chip) {
 
     /* log every 100 generated samples to the Wokwi Chips Console */
     chip->log_counter++;
-    if (chip->log_counter >= 100) {
+    if (chip->log_counter >= 10) {
         chip->log_counter = 0;
         printf(
             "MAX30102 | BPM: %.1f | phase: %.4f | wave: %.1f | RED: %lu | IR: %lu | FIFO: %u\n",

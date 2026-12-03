@@ -1954,7 +1954,7 @@ while True:
 
     queue_graph_point(
         "respiration",
-        x,
+        GRAPH_RIGHT_X,
         resp_y_value,
         round(stretch_resistance, 3),
         stretch_raw,
@@ -1964,7 +1964,7 @@ while True:
 
     queue_graph_point(
         "gsr",
-        x,
+        GRAPH_RIGHT_X,
         gsr_y_value,
         round(gsr_resistance, 3),
         gsr_adc,

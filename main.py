@@ -1215,18 +1215,158 @@ display2.draw_rectangle(
 )
 
 
-# Heart-rate graph
+# hardware graph scrolling
 
-HR_GRAPH_X_STEP = 2
+SCREEN1_SCROLL_STEP = 4
+SCREEN2_SCROLL_STEP = 2
+GRAPH_RIGHT_X = 318
+
+screen1_scroll_offset = 0
+screen2_scroll_offset = 0
+
+
+def configure_horizontal_scroll(target_display):
+    # the panel is rotated 90 degrees, so vertical scrolling moves pixels horizontally
+    target_display.write_cmd(
+        Display.VSCRDEF,
+        0x00, 0x00,
+        0x01, 0x40,
+        0x00, 0x00
+    )
+    target_display.write_cmd(Display.VSCRSADD, 0x00, 0x00)
+
+
+def redraw_screen1_fixed_ui(phase_str, stretch_resistance, gsr_resistance):
+    display.fill_rectangle(0, 0, 320, 17, black)
+    display.draw_text8x8(4, 5, "respiration:", white, black)
+    display.draw_text8x8(
+        105, 5,
+        f"{phase_str} ({stretch_resistance:6.1f}k) ",
+        cyan, black
+    )
+
+    display.fill_rectangle(0, gsr_y - 18, 320, 17, black)
+    display.draw_line(0, gsr_y - 18, 319, gsr_y - 18, gray)
+    display.draw_text8x8(
+        4, gsr_y - 13,
+        "skin resistance (kOhm):",
+        white, black
+    )
+    display.draw_text8x8(
+        190, gsr_y - 13,
+        f"{gsr_resistance:6.1f} k ",
+        green, black
+    )
+
+    display.draw_rectangle(resp_x, resp_y, resp_w, resp_h, gray)
+    display.draw_line(
+        1, resp_mid_y, resp_w - 2, resp_mid_y, dark
+    )
+    display.draw_rectangle(gsr_x, gsr_y, gsr_w, gsr_h, gray)
+
+
+def update_screen1_graphs(
+    resp_value, gsr_value, phase_str,
+    stretch_resistance, gsr_resistance
+):
+    global screen1_scroll_offset
+    global prev_resp_y, prev_gsr_y
+
+    screen1_scroll_offset = (
+        screen1_scroll_offset - SCREEN1_SCROLL_STEP
+    ) % 320
+
+    display.write_cmd(
+        Display.VSCRSADD,
+        (screen1_scroll_offset >> 8) & 0xFF,
+        screen1_scroll_offset & 0xFF
+    )
+
+    # clear the newly exposed right edge of both graphs
+    clear_x = GRAPH_RIGHT_X - SCREEN1_SCROLL_STEP + 1
+    display.fill_rectangle(
+        clear_x, resp_y + 1,
+        SCREEN1_SCROLL_STEP, resp_h - 2,
+        black
+    )
+    display.fill_rectangle(
+        clear_x, gsr_y + 1,
+        SCREEN1_SCROLL_STEP, gsr_h - 2,
+        black
+    )
+
+    redraw_screen1_fixed_ui(
+        phase_str, stretch_resistance, gsr_resistance
+    )
+
+    display.draw_line(
+        GRAPH_RIGHT_X - SCREEN1_SCROLL_STEP,
+        prev_resp_y,
+        GRAPH_RIGHT_X,
+        resp_value,
+        cyan
+    )
+    display.draw_line(
+        GRAPH_RIGHT_X - SCREEN1_SCROLL_STEP,
+        prev_gsr_y,
+        GRAPH_RIGHT_X,
+        gsr_value,
+        green
+    )
+
+    prev_resp_y = resp_value
+    prev_gsr_y = gsr_value
+
+
+def redraw_screen2_fixed_ui(motion_g):
+    display2.fill_rectangle(0, 0, 320, 17, black)
+    display2.draw_text8x8(4, 5, "heart rate:", white, black)
+
+    bpm_text = (
+        f"{bpm:3d} bpm "
+        if bpm > 0
+        else "-- bpm  "
+    )
+    display2.draw_text8x8(100, 5, bpm_text, red, black)
+
+    display2.fill_rectangle(0, mot_y - 18, 320, 17, black)
+    display2.draw_line(
+        0, mot_y - 18, 319, mot_y - 18, gray
+    )
+    display2.draw_text8x8(
+        4, mot_y - 13, "leg motion:", white, black
+    )
+    display2.draw_text8x8(
+        100, mot_y - 13, f"{motion_g:4.2f} g ", yellow, black
+    )
+
+    display2.draw_rectangle(hr_x, hr_y, hr_w, hr_h, gray)
+    for guide_bpm in (60, 100, 140):
+        guide_y = heart_rate_graph_y(guide_bpm)
+        display2.draw_line(
+            hr_x + 1, guide_y,
+            hr_x + hr_w - 2, guide_y,
+            dark
+        )
+
+    display2.draw_rectangle(mot_x, mot_y, mot_w, mot_h, gray)
+
+
+# configure both lcds for horizontal paper-style scrolling
+configure_horizontal_scroll(display)
+configure_horizontal_scroll(display2)
+
+
+# heart-rate graph
+
+HR_GRAPH_X_STEP = SCREEN2_SCROLL_STEP
 HR_GRAPH_INTERVAL_MS = 250
 
 HR_GRAPH_MIN_BPM = 40.0
 HR_GRAPH_MAX_BPM = 180.0
 
-hr_graph_x = 2
-prev_hr_graph_x = None
 prev_hr_graph_y = None
-
+prev_mot_graph_y = None
 last_hr_graph_ms = time.ticks_ms()
 
 
@@ -1559,12 +1699,11 @@ def shutdown_system():
     return sd_shutdown_ok
 
 
-# Heart-rate graph drawing
+# heart-rate and leg-motion graph drawing
 
-def draw_hr_trend_point():
-    global hr_graph_x
-    global prev_hr_graph_x
-    global prev_hr_graph_y
+def draw_hr_trend_point(motion_y, motion_g):
+    global screen2_scroll_offset
+    global prev_hr_graph_y, prev_mot_graph_y
     global last_hr_graph_ms
 
     current_ms = time.ticks_ms()
@@ -1577,57 +1716,77 @@ def draw_hr_trend_point():
 
     last_hr_graph_ms = current_ms
 
-    current_x = hr_graph_x
+    screen2_scroll_offset = (
+        screen2_scroll_offset - SCREEN2_SCROLL_STEP
+    ) % 320
 
-    clear_start = current_x + 1
-    clear_width = HR_GRAPH_X_STEP
+    display2.write_cmd(
+        Display.VSCRSADD,
+        (screen2_scroll_offset >> 8) & 0xFF,
+        screen2_scroll_offset & 0xFF
+    )
 
-    right_edge = hr_x + hr_w - 1
+    # clear the newly exposed right edge of both graphs
+    clear_x = GRAPH_RIGHT_X - SCREEN2_SCROLL_STEP + 1
+    display2.fill_rectangle(
+        clear_x, hr_y + 1,
+        SCREEN2_SCROLL_STEP, hr_h - 2,
+        black
+    )
+    display2.fill_rectangle(
+        clear_x, mot_y + 1,
+        SCREEN2_SCROLL_STEP, mot_h - 2,
+        black
+    )
 
-    if clear_start + clear_width > right_edge:
-        clear_width = right_edge - clear_start
+    redraw_screen2_fixed_ui(motion_g)
 
-    if clear_width > 0:
-        display2.fill_rectangle(
-            clear_start,
-            hr_y + 1,
-            clear_width,
-            hr_h - 2,
-            black
+    # draw the newest leg-motion sample at the fixed right edge
+    if prev_mot_graph_y is None:
+        display2.draw_pixel(
+            GRAPH_RIGHT_X, motion_y, yellow
+        )
+    else:
+        display2.draw_line(
+            GRAPH_RIGHT_X - SCREEN2_SCROLL_STEP,
+            prev_mot_graph_y,
+            GRAPH_RIGHT_X,
+            motion_y,
+            yellow
         )
 
-        for guide_bpm in (60, 100, 140):
-            guide_y = heart_rate_graph_y(guide_bpm)
+    prev_mot_graph_y = motion_y
 
-            display2.draw_line(
-                clear_start,
-                guide_y,
-                clear_start + clear_width - 1,
-                guide_y,
-                dark
-            )
+    queue_graph_point(
+        "leg_motion",
+        GRAPH_RIGHT_X,
+        motion_y,
+        round(motion_g, 5),
+        round(motion_g, 5),
+        bpm,
+        "none"
+    )
 
+    # draw the newest bpm sample on the same time scale
     if bpm > 0:
         current_y = heart_rate_graph_y(bpm)
 
-        if prev_hr_graph_x is not None:
+        if prev_hr_graph_y is not None:
             display2.draw_line(
-                prev_hr_graph_x,
+                GRAPH_RIGHT_X - SCREEN2_SCROLL_STEP,
                 prev_hr_graph_y,
-                current_x,
+                GRAPH_RIGHT_X,
                 current_y,
                 red
             )
         else:
             display2.draw_pixel(
-                current_x,
-                current_y,
-                red
+                GRAPH_RIGHT_X, current_y, red
             )
 
         queue_graph_point(
             "heart_rate",
-            current_x,
+            GRAPH_RIGHT_X,
             current_y,
             bpm,
             red_sample_value,
@@ -1635,26 +1794,12 @@ def draw_hr_trend_point():
             "none"
         )
 
-        prev_hr_graph_x = current_x
         prev_hr_graph_y = current_y
-
     else:
-        prev_hr_graph_x = None
-        prev_hr_graph_y = None
-
-    hr_graph_x += HR_GRAPH_X_STEP
-
-    if hr_graph_x >= hr_x + hr_w - 2:
-        hr_graph_x = hr_x + 2
-        prev_hr_graph_x = None
         prev_hr_graph_y = None
 
 
 # Main loop setup
-
-GRAPH_X_SCALE = 4
-
-x = GRAPH_X_SCALE
 
 prev_resp_y = resp_mid_y
 prev_gsr_y = gsr_y + (gsr_h // 2)
@@ -1782,8 +1927,6 @@ while True:
         red_ac_peak = 100.0
         bpm = 0
 
-    draw_hr_trend_point()
-
     motion_g = read_leg_motion()
 
     raw_mot_y = (
@@ -1801,95 +1944,13 @@ while True:
         mot_y + mot_h - 3
     )
 
-    clear_x = x + 1
-
-    if clear_x < 319:
-        clear_w = min(
-            GRAPH_X_SCALE + 2,
-            319 - clear_x
-        )
-
-        display.fill_rectangle(
-            clear_x,
-            resp_y + 1,
-            clear_w,
-            resp_h - 2,
-            black
-        )
-
-        display.draw_line(
-            clear_x,
-            resp_mid_y,
-            clear_x + clear_w - 1,
-            resp_mid_y,
-            dark
-        )
-
-        display.fill_rectangle(
-            clear_x,
-            gsr_y + 1,
-            clear_w,
-            gsr_h - 2,
-            black
-        )
-
-        display2.fill_rectangle(
-            clear_x,
-            mot_y + 1,
-            clear_w,
-            mot_h - 2,
-            black
-        )
-
-    if x > GRAPH_X_SCALE:
-        previous_x = x - GRAPH_X_SCALE
-
-        display.draw_line(
-            previous_x,
-            prev_resp_y,
-            x,
-            resp_y_value,
-            cyan
-        )
-
-        display.draw_line(
-            previous_x,
-            prev_gsr_y,
-            x,
-            gsr_y_value,
-            green
-        )
-
-        display2.draw_line(
-            previous_x,
-            prev_mot_y,
-            x,
-            mot_y_value,
-            yellow
-        )
-
-    else:
-        display.draw_pixel(
-            x,
-            resp_y_value,
-            cyan
-        )
-
-        display.draw_pixel(
-            x,
-            gsr_y_value,
-            green
-        )
-
-        display2.draw_pixel(
-            x,
-            mot_y_value,
-            yellow
-        )
-
-    prev_resp_y = resp_y_value
-    prev_gsr_y = gsr_y_value
-    prev_mot_y = mot_y_value
+    update_screen1_graphs(
+        resp_y_value,
+        gsr_y_value,
+        phase_str,
+        stretch_resistance,
+        gsr_resistance
+    )
 
     queue_graph_point(
         "respiration",
@@ -1911,54 +1972,7 @@ while True:
         phase_str
     )
 
-    queue_graph_point(
-        "leg_motion",
-        x,
-        mot_y_value,
-        round(motion_g, 5),
-        round(motion_g, 5),
-        bpm,
-        phase_str
-    )
-
-    if x % 5 == 0:
-        display.draw_text8x8(
-            105,
-            5,
-            f"{phase_str} ({stretch_resistance:6.1f}k) ",
-            cyan,
-            black
-        )
-
-        display.draw_text8x8(
-            190,
-            gsr_y - 13,
-            f"{gsr_resistance:6.1f} k ",
-            green,
-            black
-        )
-
-        bpm_text = (
-            f"{bpm:3d} bpm "
-            if bpm > 0
-            else "-- bpm  "
-        )
-
-        display2.draw_text8x8(
-            100,
-            5,
-            bpm_text,
-            red,
-            black
-        )
-
-        display2.draw_text8x8(
-            100,
-            mot_y - 13,
-            f"{motion_g:4.2f} g ",
-            yellow,
-            black
-        )
+    draw_hr_trend_point(mot_y_value, motion_g)
 
     current_ms = time.ticks_ms()
 
@@ -1981,11 +1995,6 @@ while True:
         ) >= REPLAY_FLUSH_INTERVAL_MS:
             flush_log()
 
-    x += GRAPH_X_SCALE
-
-    if x >= 319:
-        x = GRAPH_X_SCALE
-
     time.sleep_ms(15)
 
 
@@ -1993,6 +2002,9 @@ while True:
 
 if shutdown_requested:
     sd_shutdown_ok = shutdown_system()
+
+    display.write_cmd(Display.VSCRSADD, 0x00, 0x00)
+    display2.write_cmd(Display.VSCRSADD, 0x00, 0x00)
 
     display.clear(black)
     display2.clear(black)
